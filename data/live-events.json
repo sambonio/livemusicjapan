@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:49+09:00",
+ "updated": "2027-01-01T10:06+09:00",
  "venues": {
   "shelter": {
    "name": {
@@ -254,222 +254,6 @@
  "events": [
   {
    "soldOut": false,
-   "venue": "liquidroom",
-   "date": "2026-12-31",
-   "open": null,
-   "start": null,
-   "title": {
-    "ja": ""
-   },
-   "artist": {
-    "ja": "liquidroom presents NEW YEAR FESTIVAL 2027"
-   },
-   "genre": "various",
-   "price": 8000,
-   "priceText": "DOOR ¥8,000(税込・ドリンクチャージ別) ※現金のみ ※前売りチケットの方の入場が落ち着き次第販売開始予定",
-   "url": "https://www.liquidroom.net/schedule/lr_nyp2027_20261231",
-   "id": 1
-  },
-  {
-   "soldOut": false,
-   "venue": "ufoclub",
-   "date": "2026-12-31",
-   "open": null,
-   "start": null,
-   "title": {
-    "ja": "CLOSE"
-   },
-   "artist": {
-    "ja": "CLOSE"
-   },
-   "genre": "rock",
-   "price": null,
-   "priceText": null,
-   "url": "https://www.ufoclub.jp/schedule/",
-   "id": 2
-  },
-  {
-   "soldOut": false,
-   "venue": "unit",
-   "date": "2026-12-31",
-   "open": "22:00",
-   "start": null,
-   "title": {
-    "ja": "UNIT & CIRCUS presents PARADISE CIRCUS"
-   },
-   "artist": {
-    "ja": "JAEL / kZm / MC YALLAH / RYOTA ft. RIKO DAN / SKIN ON SKIN / VJ: JACKSON KAKI / ALIX PEREZ / BENNY L / ETHERWOOD / HUGH HARDIE / MAKOTO / NEKO MAFIA / V DUBS / VJ: CONOSYUNYA / FULLHOUSE / MORE TBA"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www.unit-tokyo.com/schedule/15593/",
-   "id": 3
-  },
-  {
-   "soldOut": false,
-   "venue": "loft",
-   "date": "2026-12-31",
-   "open": "11:20",
-   "start": "11:50",
-   "title": {
-    "ja": "BELLRING少女ハート主催「Q/B」"
-   },
-   "artist": {
-    "ja": "BELLRING少女ハート / クマリデパート"
-   },
-   "genre": "rock",
-   "price": null,
-   "priceText": null,
-   "url": "https://www.loft-prj.co.jp/loft/schedule/370994",
-   "id": 4
-  },
-  {
-   "soldOut": false,
-   "venue": "shelter",
-   "date": "2026-12-31",
-   "open": "11:30",
-   "start": "12:00",
-   "title": {
-    "ja": "Nikoん 企画 「大晦日」"
-   },
-   "artist": {
-    "ja": "Nikoん / 石原祐太 / ルサンチマン"
-   },
-   "genre": "rock",
-   "price": null,
-   "priceText": null,
-   "url": "https://www.loft-prj.co.jp/shelter/368716",
-   "id": 5
-  },
-  {
-   "soldOut": false,
-   "venue": "shelter",
-   "date": "2026-12-31",
-   "open": "18:00",
-   "start": "18:30",
-   "title": {
-    "ja": "『きのホ。の大晦日総決算ワンマンライブ』"
-   },
-   "artist": {
-    "ja": "きのホ。"
-   },
-   "genre": "rock",
-   "price": null,
-   "priceText": null,
-   "url": "https://www.loft-prj.co.jp/shelter/371665",
-   "id": 6
-  },
-  {
-   "soldOut": false,
-   "venue": "metro",
-   "date": "2026-12-31",
-   "open": "21:00",
-   "start": "21:00",
-   "title": {
-    "ja": "METRO COUNTDOWN 2026▶︎2027"
-   },
-   "artist": {
-    "ja": "METRO COUNTDOWN 2026▶︎2027"
-   },
-   "genre": "various",
-   "price": 3000,
-   "priceText": "OPEN：21:00 Door : ¥3,000＋1drink Student discount : ¥2,000＋1drink",
-   "url": "https://www.metro.ne.jp/schedule/261231a/",
-   "id": 7
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2026-12-31",
-   "open": "21:00",
-   "start": "21:00",
-   "title": {
-    "ja": "-108 Spirits-"
-   },
-   "artist": {
-    "ja": "WWW New Year Party 2026-27"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020211.php",
-   "id": 8
-  },
-  {
-   "soldOut": false,
-   "venue": "socore",
-   "date": "2026-12-31",
-   "open": "22:00",
-   "start": "22:00",
-   "title": {
-    "ja": "LAST CODE 2026 → 2027"
-   },
-   "artist": {
-    "ja": "■DJ AOKI takamasa Yoske Yuhi Spot ■FOOD atmosphäre (寿司)"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": "Start: 22:00 / Adv: ¥FREE (1DRINKオーダー) / Door: ¥FREE (1DRINKオーダー)",
-   "url": "https://socorefactory.com/schedule/2026/12/31/last-code-2026-%e2%86%92-2027/",
-   "id": 9
-  },
-  {
-   "soldOut": false,
-   "venue": "loft",
-   "date": "2026-12-31",
-   "open": "22:00",
-   "start": "23:00",
-   "title": {
-    "ja": "大森靖子カウントダウンライブ2026-2027"
-   },
-   "artist": {
-    "ja": "大森靖子"
-   },
-   "genre": "rock",
-   "price": null,
-   "priceText": null,
-   "url": "https://www.loft-prj.co.jp/loft/schedule/367982",
-   "id": 10
-  },
-  {
-   "soldOut": false,
-   "venue": "shelter",
-   "date": "2026-12-31",
-   "open": "23:00",
-   "start": "23:30",
-   "title": {
-    "ja": "『COUNTDOWN KINOPO 2627』"
-   },
-   "artist": {
-    "ja": "きのホ。"
-   },
-   "genre": "rock",
-   "price": null,
-   "priceText": null,
-   "url": "https://www.loft-prj.co.jp/shelter/371666",
-   "id": 11
-  },
-  {
-   "soldOut": false,
-   "venue": "nano",
-   "date": "2026-12-31",
-   "open": "17:00",
-   "start": "25:00",
-   "title": {
-    "ja": "毎年恒例！！『MOGRAN'COUNT DOWN 2026→2027"
-   },
-   "artist": {
-    "ja": "Guest : CeeeSTee / Native Rapper (DJ &SHOT LIVE) / zico (FINE DAYY) / loopcoda (wav.yo) DJ : mogran'BAR"
-   },
-   "genre": "rock",
-   "price": null,
-   "priceText": "[open] 17:00 close25:00 / [start] [adv] \\FREE / [door] \\",
-   "url": "http://livehouse-nano.com/schedule.php",
-   "id": 12
-  },
-  {
-   "soldOut": false,
    "venue": "pitinn",
    "date": "2027-01-01",
    "open": null,
@@ -484,7 +268,7 @@
    "price": null,
    "priceText": null,
    "url": "https://pit-inn.com/artist_live_info/270101/",
-   "id": 13
+   "id": 1
   },
   {
    "soldOut": false,
@@ -502,7 +286,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 14
+   "id": 2
   },
   {
    "soldOut": false,
@@ -520,7 +304,7 @@
    "price": null,
    "priceText": "Start: 22:00 / Adv: ¥FREE (1DRINKオーダー) / Door: ¥FREE (1DRINKオーダー)",
    "url": "https://socorefactory.com/schedule/2027/01/01/last-code-2026-%e2%86%92-2027-2/",
-   "id": 15
+   "id": 3
   },
   {
    "soldOut": false,
@@ -538,7 +322,7 @@
    "price": null,
    "priceText": null,
    "url": "https://pit-inn.com/artist_live_info/1-2-%e6%98%bc%e3%81%ae%e9%83%a8-%e3%81%8a%e4%bc%91%e3%81%bf/",
-   "id": 16
+   "id": 4
   },
   {
    "soldOut": false,
@@ -556,7 +340,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 17
+   "id": 5
   },
   {
    "soldOut": false,
@@ -574,7 +358,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/loft/schedule/370301",
-   "id": 18
+   "id": 6
   },
   {
    "soldOut": false,
@@ -592,7 +376,7 @@
    "price": 2000,
    "priceText": "Start: 17:30 / Adv: ¥2,000 (D別) / Door: ¥7,000 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/02/%e6%96%b0%e6%98%a5%e3%81%a0%e3%82%88%ef%bc%81%ef%bc%81%e7%ac%ac6%e5%9b%9e%e3%80%8c%e6%9a%97%e9%97%87%e3%81%b2%e3%81%a8%e3%82%8a%e3%81%bc%e3%81%a3%e3%81%a1%e3%83%af%e3%83%b3%e3%83%9e%e3%83%b3%e3%82%b7/",
-   "id": 19
+   "id": 7
   },
   {
    "soldOut": false,
@@ -601,7 +385,7 @@
    "open": "17:30",
    "start": "18:00",
    "title": {
-    "ja": ""
+    "ja": "チケット売り切れ"
    },
    "artist": {
     "ja": "NEW YEAR SPECIAL 2027 森山威男 3DAYS"
@@ -610,7 +394,7 @@
    "price": 5500,
    "priceText": "￥5,500税込 ￥5,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270102moriyama/",
-   "id": 20
+   "id": 8
   },
   {
    "soldOut": false,
@@ -628,7 +412,7 @@
    "price": null,
    "priceText": null,
    "url": "https://pit-inn.com/artist_live_info/1-3-%e6%98%bc%e3%81%ae%e9%83%a8-%e3%81%8a%e4%bc%91%e3%81%bf/",
-   "id": 21
+   "id": 9
   },
   {
    "soldOut": false,
@@ -646,7 +430,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 22
+   "id": 10
   },
   {
    "soldOut": false,
@@ -664,7 +448,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/loft/schedule/365253",
-   "id": 23
+   "id": 11
   },
   {
    "soldOut": false,
@@ -682,7 +466,7 @@
    "price": 3900,
    "priceText": "Start: 14:00 / Adv: ¥3,900 (D別) / Door: ¥5,000 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/03/irie-2027/",
-   "id": 24
+   "id": 12
   },
   {
    "soldOut": false,
@@ -700,7 +484,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/loft/schedule/370635",
-   "id": 25
+   "id": 13
   },
   {
    "soldOut": false,
@@ -717,8 +501,8 @@
    "genre": "various",
    "price": 6000,
    "priceText": "ADV ￥6,000 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 26
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 14
   },
   {
    "soldOut": false,
@@ -736,7 +520,7 @@
    "price": 5500,
    "priceText": "￥5,500税込 ￥5,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270103moriyama/",
-   "id": 27
+   "id": 15
   },
   {
    "soldOut": false,
@@ -754,7 +538,7 @@
    "price": null,
    "priceText": null,
    "url": "https://pit-inn.com/artist_live_info/1-4-%e6%98%bc%e3%81%ae%e9%83%a8-%e3%81%8a%e4%bc%91%e3%81%bf/",
-   "id": 28
+   "id": 16
   },
   {
    "soldOut": false,
@@ -771,8 +555,8 @@
    "genre": "various",
    "price": 1000,
    "priceText": "￥1,000 / ￥1,000",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 29
+   "url": "https://janusosaka.com/schedule/",
+   "id": 17
   },
   {
    "soldOut": false,
@@ -790,7 +574,7 @@
    "price": 5500,
    "priceText": "￥5,500税込 ￥5,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270104moriyama/",
-   "id": 30
+   "id": 18
   },
   {
    "soldOut": false,
@@ -808,7 +592,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/loft/schedule/367900",
-   "id": 31
+   "id": 19
   },
   {
    "soldOut": false,
@@ -825,8 +609,8 @@
    "genre": "various",
    "price": 5500,
    "priceText": "ADV ￥5,500 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 32
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 20
   },
   {
    "soldOut": false,
@@ -844,7 +628,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/shelter/368356",
-   "id": 33
+   "id": 21
   },
   {
    "soldOut": false,
@@ -862,7 +646,7 @@
    "price": 5000,
    "priceText": "[一般] ADV.¥5000(+1D) DOOR.¥5500(+1D) [60歳以上] ADV.¥4000(+1D) DOOR.¥4500(+1D) [25歳以下] ADV.¥2000(+1D) DOOR.¥2500(+1D) ※ 高校生以下無料(要1D代) ※ ※要身分証",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 34
+   "id": 22
   },
   {
    "soldOut": false,
@@ -880,7 +664,7 @@
    "price": null,
    "priceText": null,
    "url": "https://pit-inn.com/artist_live_info/270105off/",
-   "id": 35
+   "id": 23
   },
   {
    "soldOut": false,
@@ -897,8 +681,8 @@
    "genre": "rock",
    "price": 3000,
    "priceText": "[open] 11:30 / [start] 12:00 [adv] \\3000 / [door] \\3500",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 36
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 24
   },
   {
    "soldOut": false,
@@ -916,7 +700,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/loft/schedule/368916",
-   "id": 37
+   "id": 25
   },
   {
    "soldOut": false,
@@ -933,8 +717,8 @@
    "genre": "various",
    "price": 6500,
    "priceText": "ADV ￥6,500 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 38
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 26
   },
   {
    "soldOut": false,
@@ -951,8 +735,8 @@
    "genre": "various",
    "price": 5500,
    "priceText": "￥5,500 / 未定",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 39
+   "url": "https://janusosaka.com/schedule/",
+   "id": 27
   },
   {
    "soldOut": false,
@@ -970,7 +754,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/loft/schedule/370638",
-   "id": 40
+   "id": 28
   },
   {
    "soldOut": false,
@@ -988,7 +772,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 41
+   "id": 29
   },
   {
    "soldOut": false,
@@ -1006,7 +790,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/shelter/368767",
-   "id": 42
+   "id": 30
   },
   {
    "soldOut": false,
@@ -1024,7 +808,7 @@
    "price": null,
    "priceText": null,
    "url": "https://pit-inn.com/artist_live_info/1-6-%e6%98%bc%e3%81%ae%e9%83%a8-%e3%81%8a%e4%bc%91%e3%81%bf/",
-   "id": 43
+   "id": 31
   },
   {
    "soldOut": false,
@@ -1041,8 +825,8 @@
    "genre": "various",
    "price": 9400,
    "priceText": "ADV ￥9,400 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 44
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 32
   },
   {
    "soldOut": false,
@@ -1059,8 +843,8 @@
    "genre": "various",
    "price": 4400,
    "priceText": "ADV ￥4,400 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 45
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 33
   },
   {
    "soldOut": false,
@@ -1078,7 +862,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/loft/schedule/368918",
-   "id": 46
+   "id": 34
   },
   {
    "soldOut": false,
@@ -1095,8 +879,8 @@
    "genre": "various",
    "price": 2300,
    "priceText": "￥2,300 / ￥2,800",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 47
+   "url": "https://janusosaka.com/schedule/",
+   "id": 35
   },
   {
    "soldOut": false,
@@ -1114,7 +898,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/loft/schedule/371626",
-   "id": 48
+   "id": 36
   },
   {
    "soldOut": false,
@@ -1131,8 +915,8 @@
    "genre": "rock",
    "price": 3500,
    "priceText": "[open] 18:30 / [start] 19:00 [adv] \\3500 / [door] \\4000",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 49
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 37
   },
   {
    "soldOut": false,
@@ -1150,7 +934,7 @@
    "price": 1600,
    "priceText": "Start: 19:00 / Adv: ¥1,600 (D込) / Door: ¥1,600 (D込)",
    "url": "https://socorefactory.com/schedule/2027/01/06/%e3%83%8a%e3%82%a4%e3%83%b3%e3%83%86%e3%82%a3%e3%83%bc%e3%82%ba%e3%81%af%e7%aa%81%e7%84%b6%e3%81%ab-47/",
-   "id": 50
+   "id": 38
   },
   {
    "soldOut": false,
@@ -1168,7 +952,7 @@
    "price": null,
    "priceText": null,
    "url": "https://pit-inn.com/artist_live_info/270106/",
-   "id": 51
+   "id": 39
   },
   {
    "soldOut": false,
@@ -1186,7 +970,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/shelter/370283",
-   "id": 52
+   "id": 40
   },
   {
    "soldOut": false,
@@ -1204,7 +988,7 @@
    "price": 2800,
    "priceText": "ADV.¥2800(+1D) DOOR.¥3300(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 53
+   "id": 41
   },
   {
    "soldOut": false,
@@ -1222,7 +1006,7 @@
    "price": 2000,
    "priceText": "OPEN：22:00 Door: 2000yen inc.1drink",
    "url": "https://www.metro.ne.jp/schedule/270106/",
-   "id": 54
+   "id": 42
   },
   {
    "soldOut": false,
@@ -1240,7 +1024,7 @@
    "price": null,
    "priceText": null,
    "url": "https://pit-inn.com/artist_live_info/270107off/",
-   "id": 55
+   "id": 43
   },
   {
    "soldOut": false,
@@ -1257,8 +1041,8 @@
    "genre": "various",
    "price": 4500,
    "priceText": "ADV ￥4,500 / DOOR ￥5,000",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 56
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 44
   },
   {
    "soldOut": false,
@@ -1275,8 +1059,8 @@
    "genre": "various",
    "price": 4500,
    "priceText": "ADV ￥4,500 / DOOR ￥5,000",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 57
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 45
   },
   {
    "soldOut": false,
@@ -1293,8 +1077,8 @@
    "genre": "various",
    "price": 2300,
    "priceText": "￥2,300 / ￥2,800",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 58
+   "url": "https://janusosaka.com/schedule/",
+   "id": 46
   },
   {
    "soldOut": false,
@@ -1312,7 +1096,7 @@
    "price": 4400,
    "priceText": "ADV ¥4,400(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/paddles_20270107",
-   "id": 59
+   "id": 47
   },
   {
    "soldOut": false,
@@ -1330,7 +1114,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/loft/schedule/368065",
-   "id": 60
+   "id": 48
   },
   {
    "soldOut": false,
@@ -1348,7 +1132,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/shelter/370696",
-   "id": 61
+   "id": 49
   },
   {
    "soldOut": false,
@@ -1366,7 +1150,7 @@
    "price": 2800,
    "priceText": "ADV.¥2800(+1D) DOOR.¥3300(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 62
+   "id": 50
   },
   {
    "soldOut": false,
@@ -1383,8 +1167,8 @@
    "genre": "rock",
    "price": 2000,
    "priceText": "[open] 19:00 / [start] 19:30 [adv] \\2000 / [door] \\2500",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 63
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 51
   },
   {
    "soldOut": false,
@@ -1402,7 +1186,7 @@
    "price": 2000,
    "priceText": "OPEN：22:00 Door: 2000yen inc.1drink",
    "url": "https://www.metro.ne.jp/schedule/270107/",
-   "id": 64
+   "id": 52
   },
   {
    "soldOut": false,
@@ -1420,25 +1204,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.unit-tokyo.com/schedule/15305/",
-   "id": 65
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-08",
-   "open": "12:30",
-   "start": "13:30",
-   "title": {
-    "ja": "とぅーし One Man Live「X ECHO」"
-   },
-   "artist": {
-    "ja": "とぅーし"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020171.php",
-   "id": 66
+   "id": 53
   },
   {
    "soldOut": false,
@@ -1456,7 +1222,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/umi-ogimi-trio1/",
-   "id": 67
+   "id": 54
   },
   {
    "soldOut": false,
@@ -1474,7 +1240,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/loft/schedule/354471",
-   "id": 68
+   "id": 55
   },
   {
    "soldOut": false,
@@ -1491,8 +1257,8 @@
    "genre": "various",
    "price": 6500,
    "priceText": "ADV ￥6,500 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 69
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 56
   },
   {
    "soldOut": false,
@@ -1509,8 +1275,8 @@
    "genre": "rock",
    "price": 3000,
    "priceText": "[open] 18:30 / [start] 19:00 [adv] \\3000 / [door] \\3500",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 70
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 57
   },
   {
    "soldOut": false,
@@ -1528,25 +1294,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 71
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-08",
-   "open": "18:00",
-   "start": "19:00",
-   "title": {
-    "ja": "ぽこピーと柴田聡子の新春うたはじめ"
-   },
-   "artist": {
-    "ja": "ぽこピー (ぽんぽこ＆ピーナッツくん) / 柴田聡子"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020240.php",
-   "id": 72
+   "id": 58
   },
   {
    "soldOut": false,
@@ -1564,7 +1312,7 @@
    "price": 6600,
    "priceText": "前売り:￥6,600税込 ￥6,000＋税（1DRINK付) 当日: ￥7,150税込 ￥6,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270108smash/",
-   "id": 73
+   "id": 59
   },
   {
    "soldOut": false,
@@ -1582,7 +1330,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/shelter/371001",
-   "id": 74
+   "id": 60
   },
   {
    "soldOut": false,
@@ -1600,7 +1348,7 @@
    "price": 2000,
    "priceText": "Start: 19:30 / Adv: ¥2,000 (D別) / Door: ¥2,500 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/08/lifelong-song-12/",
-   "id": 75
+   "id": 61
   },
   {
    "soldOut": false,
@@ -1618,7 +1366,7 @@
    "price": 2500,
    "priceText": "OPEN：22:00 DOOR.¥2,500＋1D Under 27.¥1,500＋1D",
    "url": "https://www.metro.ne.jp/schedule/270108/",
-   "id": 76
+   "id": 62
   },
   {
    "soldOut": false,
@@ -1636,7 +1384,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/loft/schedule/367235",
-   "id": 77
+   "id": 63
   },
   {
    "soldOut": false,
@@ -1654,7 +1402,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.unit-tokyo.com/schedule/14780/",
-   "id": 78
+   "id": 64
   },
   {
    "soldOut": false,
@@ -1672,7 +1420,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/shelter/369396",
-   "id": 79
+   "id": 65
   },
   {
    "soldOut": false,
@@ -1690,7 +1438,7 @@
    "price": 2500,
    "priceText": "￥2,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e4%b8%ad%e8%a5%bf%e6%9a%81%e5%ad%90band-3/",
-   "id": 80
+   "id": 66
   },
   {
    "soldOut": false,
@@ -1708,7 +1456,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/loft/schedule/370086",
-   "id": 81
+   "id": 67
   },
   {
    "soldOut": false,
@@ -1725,8 +1473,8 @@
    "genre": "various",
    "price": 5500,
    "priceText": "￥5,500 / ￥6,300",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 82
+   "url": "https://janusosaka.com/schedule/",
+   "id": 68
   },
   {
    "soldOut": false,
@@ -1744,25 +1492,7 @@
    "price": 2500,
    "priceText": "ADV.¥2500(+1D) DOOR.¥3000(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 83
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-09",
-   "open": "17:00",
-   "start": "17:00",
-   "title": {
-    "ja": "WWW presents PISTACHIO STUDIO"
-   },
-   "artist": {
-    "ja": "鈴木真海子 / 思い出野郎Aチーム / kiki vivi lily with Whelmey / w.a.u & Friends / rice water Groove ＆ DJ Komogi / 原島\"ど真ん中\"宙芳 / TAJIMA HAL / 安藤つ良し / CBS & Chicken Is Nice / Youth of Roots / uin & Friends / SCRATCH SUMOU / 凸凹。 / TOSHIKI HAYASHI(%C)"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020217.php",
-   "id": 84
+   "id": 69
   },
   {
    "soldOut": true,
@@ -1779,8 +1509,8 @@
    "genre": "various",
    "price": null,
    "priceText": "ADV SOLD OUT",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 85
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 70
   },
   {
    "soldOut": false,
@@ -1798,7 +1528,7 @@
    "price": 7700,
    "priceText": "ADV スタンディング一般 ¥7,700(税込・ドリンクチャージ別)フロア後方指定席¥9,900(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/j_20270109",
-   "id": 86
+   "id": 71
   },
   {
    "soldOut": false,
@@ -1815,8 +1545,8 @@
    "genre": "rock",
    "price": 2500,
    "priceText": "[open] 17:30 / [start] 18:00 [adv] \\2500 / [door] \\3000",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 87
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 72
   },
   {
    "soldOut": false,
@@ -1834,7 +1564,7 @@
    "price": 3300,
    "priceText": "￥3,300税込 ￥3,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270109quadrangle/",
-   "id": 88
+   "id": 73
   },
   {
    "soldOut": false,
@@ -1852,7 +1582,7 @@
    "price": 2000,
    "priceText": "OPEN：22:00 DOOR. ¥2,000+1D ADV. ¥1,500+1D",
    "url": "https://www.metro.ne.jp/schedule/270109/",
-   "id": 89
+   "id": 74
   },
   {
    "soldOut": false,
@@ -1870,7 +1600,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.unit-tokyo.com/schedule/15550/",
-   "id": 90
+   "id": 75
   },
   {
    "soldOut": false,
@@ -1888,7 +1618,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/shelter/369575",
-   "id": 91
+   "id": 76
   },
   {
    "soldOut": false,
@@ -1906,7 +1636,7 @@
    "price": 2500,
    "priceText": "￥2,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e6%9d%be%e4%ba%95%e5%ae%8f%e6%a8%b9trio-3/",
-   "id": 92
+   "id": 77
   },
   {
    "soldOut": false,
@@ -1923,8 +1653,8 @@
    "genre": "various",
    "price": 3900,
    "priceText": "￥3,900 / 未定",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 93
+   "url": "https://janusosaka.com/schedule/",
+   "id": 78
   },
   {
    "soldOut": false,
@@ -1942,25 +1672,7 @@
    "price": 7700,
    "priceText": "ADV スタンディング一般 ¥7,700(税込・ドリンクチャージ別)フロア後方指定席¥9,900(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/j_20270110",
-   "id": 94
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-10",
-   "open": "16:15",
-   "start": "17:00",
-   "title": {
-    "ja": "cali≠gari TOUR「Re(member):14」"
-   },
-   "artist": {
-    "ja": "cali≠gari / 白石元久 / 眞屋善彬"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/019988.php",
-   "id": 95
+   "id": 79
   },
   {
    "soldOut": false,
@@ -1977,8 +1689,8 @@
    "genre": "various",
    "price": 4400,
    "priceText": "ADV ￥4,400 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 96
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 80
   },
   {
    "soldOut": false,
@@ -1995,8 +1707,8 @@
    "genre": "rock",
    "price": 2000,
    "priceText": "[open] 17:30 / [start] 18:00 [adv] \\2000(学生¥1500) / [door] \\",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 97
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 81
   },
   {
    "soldOut": false,
@@ -2014,25 +1726,7 @@
    "price": 1500,
    "priceText": "Start: 18:00 / Adv: ¥1,500 (D別) / Door: ¥1,500 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/10/club-mansion-15/",
-   "id": 98
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-10",
-   "open": "17:00",
-   "start": "18:00",
-   "title": {
-    "ja": "1st LIVEHOUSE TOUR \"素面\""
-   },
-   "artist": {
-    "ja": "saccharin"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020074.php",
-   "id": 99
+   "id": 82
   },
   {
    "soldOut": false,
@@ -2050,7 +1744,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/shelter/368696",
-   "id": 100
+   "id": 83
   },
   {
    "soldOut": false,
@@ -2068,7 +1762,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 101
+   "id": 84
   },
   {
    "soldOut": false,
@@ -2086,7 +1780,7 @@
    "price": 3850,
    "priceText": "￥3,850税込 ￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270110triple/",
-   "id": 102
+   "id": 85
   },
   {
    "soldOut": false,
@@ -2104,7 +1798,7 @@
    "price": 2700,
    "priceText": "OPEN：22:00 Door ¥2,700+1D Adv. ¥2,200+1D U23 ¥2,200+1D",
    "url": "https://www.metro.ne.jp/schedule/270110/",
-   "id": 103
+   "id": 86
   },
   {
    "soldOut": false,
@@ -2122,7 +1816,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.unit-tokyo.com/schedule/14828/",
-   "id": 104
+   "id": 87
   },
   {
    "soldOut": false,
@@ -2140,7 +1834,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/shelter/370344",
-   "id": 105
+   "id": 88
   },
   {
    "soldOut": false,
@@ -2149,7 +1843,7 @@
    "open": "11:30",
    "start": "12:00",
    "title": {
-    "ja": "mogran'BAR"
+    "ja": "mogran'BAR』feat. もりのおんがくかい"
    },
    "artist": {
     "ja": "sakimori / 猫が居眠りしてる間に / senju / ターコイズ"
@@ -2157,8 +1851,8 @@
    "genre": "rock",
    "price": 2000,
    "priceText": "[open] 11:30 / [start] 12:00 [adv] \\2000 / [door] \\2500",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 106
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 89
   },
   {
    "soldOut": false,
@@ -2175,8 +1869,8 @@
    "genre": "various",
    "price": 2500,
    "priceText": "ADV ￥2,500 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 107
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 90
   },
   {
    "soldOut": false,
@@ -2194,7 +1888,7 @@
    "price": 2500,
    "priceText": "￥2,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e6%a3%ae%e7%94%b0%e4%bf%ae%e5%8f%b2%e3%82%ab%e3%83%ab%e3%83%86%e3%83%83%e3%83%88-6/",
-   "id": 108
+   "id": 91
   },
   {
    "soldOut": false,
@@ -2212,25 +1906,7 @@
    "price": 2500,
    "priceText": "Start: 17:00 / Adv: ¥2,500 (D別) / Door: ¥2,500 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/11/26565/",
-   "id": 109
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-11",
-   "open": "16:15",
-   "start": "17:00",
-   "title": {
-    "ja": "cali≠gari TOUR「Re(member):15」"
-   },
-   "artist": {
-    "ja": "cali≠gari / 白石元久 / 眞屋善彬"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/019989.php",
-   "id": 110
+   "id": 92
   },
   {
    "soldOut": false,
@@ -2247,8 +1923,8 @@
    "genre": "various",
    "price": 3000,
    "priceText": "￥3,000 / ￥3,500",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 111
+   "url": "https://janusosaka.com/schedule/",
+   "id": 93
   },
   {
    "soldOut": false,
@@ -2266,7 +1942,7 @@
    "price": 2500,
    "priceText": "OPEN：18:00 当日 ¥2,500＋1D U-23 ¥2,000＋1D",
    "url": "https://www.metro.ne.jp/schedule/270111/",
-   "id": 112
+   "id": 94
   },
   {
    "soldOut": false,
@@ -2284,25 +1960,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/shelter/370347",
-   "id": 113
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-11",
-   "open": "17:00",
-   "start": "18:00",
-   "title": {
-    "ja": "PM Kenobi ONEMAN LIVE AT SHIBUYA WWW"
-   },
-   "artist": {
-    "ja": "PM Kenobi"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/019742.php",
-   "id": 114
+   "id": 95
   },
   {
    "soldOut": false,
@@ -2320,7 +1978,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 115
+   "id": 96
   },
   {
    "soldOut": false,
@@ -2338,7 +1996,7 @@
    "price": 3500,
    "priceText": "￥3,500（1ドリンク付）",
    "url": "https://pit-inn.com/artist_live_info/270111tremolo/",
-   "id": 116
+   "id": 97
   },
   {
    "soldOut": false,
@@ -2356,7 +2014,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e7%a7%8b%e5%85%83%e4%bf%aex%e6%9c%ac%e7%94%b0%e7%8f%a0%e4%b9%9fx%e3%82%b9%e3%82%ac%e3%83%80%e3%82%a4%e3%83%ad%e3%83%bc/",
-   "id": 117
+   "id": 98
   },
   {
    "soldOut": false,
@@ -2373,8 +2031,8 @@
    "genre": "various",
    "price": 2800,
    "priceText": "￥2,800 / ￥3,300",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 118
+   "url": "https://janusosaka.com/schedule/",
+   "id": 99
   },
   {
    "soldOut": false,
@@ -2392,7 +2050,7 @@
    "price": 5900,
    "priceText": "ADV ¥5,900(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/chaosaurorasauce_20270112",
-   "id": 119
+   "id": 100
   },
   {
    "soldOut": false,
@@ -2410,7 +2068,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/shelter/370341",
-   "id": 120
+   "id": 101
   },
   {
    "soldOut": false,
@@ -2428,25 +2086,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 121
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-12",
-   "open": "18:15",
-   "start": "19:00",
-   "title": {
-    "ja": "chef's ONEMAN SHOW TOUR \"Neubiss 再演\""
-   },
-   "artist": {
-    "ja": "chef's"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020026.php",
-   "id": 122
+   "id": 102
   },
   {
    "soldOut": false,
@@ -2464,7 +2104,7 @@
    "price": 3300,
    "priceText": "￥3,300税込 ￥3,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270112imamura/",
-   "id": 123
+   "id": 103
   },
   {
    "soldOut": false,
@@ -2481,8 +2121,8 @@
    "genre": "various",
    "price": 6000,
    "priceText": "ADV 前方エリア：￥6,000 一般：￥2,000 招待：¥1,000 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 124
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 104
   },
   {
    "soldOut": false,
@@ -2500,7 +2140,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e5%ae%88%e8%b0%b7%e7%be%8e%e7%94%b1%e8%b2%b4-new-year-session-feat-%e6%a3%ae%e5%b1%b1%e5%a8%81%e7%94%b7/",
-   "id": 125
+   "id": 105
   },
   {
    "soldOut": false,
@@ -2517,8 +2157,8 @@
    "genre": "various",
    "price": 9800,
    "priceText": "ADV ￥9,800 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 126
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 106
   },
   {
    "soldOut": false,
@@ -2535,8 +2175,8 @@
    "genre": "various",
    "price": 2800,
    "priceText": "￥2,800 / ￥3,300",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 127
+   "url": "https://janusosaka.com/schedule/",
+   "id": 107
   },
   {
    "soldOut": false,
@@ -2554,25 +2194,7 @@
    "price": 6900,
    "priceText": "ADV ¥6,900(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/vocalsguitarpiano_20270113",
-   "id": 128
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-13",
-   "open": "18:30",
-   "start": "19:00",
-   "title": {
-    "ja": "ALLT STUDIO pre. UNSEN"
-   },
-   "artist": {
-    "ja": "ぎゅる子 / なちぴ / 前髪ぱっつん少年 / Akari24"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020178.php",
-   "id": 129
+   "id": 108
   },
   {
    "soldOut": false,
@@ -2590,7 +2212,7 @@
    "price": 3300,
    "priceText": "￥3,300税込 ￥3,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270113chordless/",
-   "id": 130
+   "id": 109
   },
   {
    "soldOut": false,
@@ -2608,7 +2230,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.loft-prj.co.jp/shelter/364454",
-   "id": 131
+   "id": 110
   },
   {
    "soldOut": true,
@@ -2626,7 +2248,7 @@
    "price": 4000,
    "priceText": "ADV.¥4000(+1D) DOOR.¥4500(+1D) ※SOLD OUT!!",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 132
+   "id": 111
   },
   {
    "soldOut": false,
@@ -2644,7 +2266,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.unit-tokyo.com/schedule/15213/",
-   "id": 133
+   "id": 112
   },
   {
    "soldOut": false,
@@ -2662,7 +2284,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e6%9d%be%e4%b8%8b%e7%be%8e%e5%8d%83%e4%bb%a3trio-26/",
-   "id": 134
+   "id": 113
   },
   {
    "soldOut": false,
@@ -2680,7 +2302,7 @@
    "price": 20000,
    "priceText": "ADV Sチケット ¥20,000(税込・ドリンクチャージ別)Aチケット ¥5,500(税込・ドリンクチャージ別) Bチケット ¥2,000(税込・ドリンクチャージ別) Cチケット ¥2,000(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/kaijin20_20270114",
-   "id": 135
+   "id": 114
   },
   {
    "soldOut": false,
@@ -2698,7 +2320,7 @@
    "price": 1000,
    "priceText": "Start: 19:00 / Adv: ¥1,000 (D別+FOOD付) / Door: ¥1,000 (D別+FOOD付)",
    "url": "https://socorefactory.com/schedule/2027/01/14/%e3%83%89%e3%82%ad%e3%83%83%ef%bc%81%ef%bc%9f%e5%a5%b3%e4%ba%8c%e4%ba%ba%e3%81%ae%e6%96%b0%e5%b9%b4%e4%bc%9a/",
-   "id": 136
+   "id": 115
   },
   {
    "soldOut": false,
@@ -2716,43 +2338,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3300(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 137
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-14",
-   "open": "18:00",
-   "start": "19:00",
-   "title": {
-    "ja": "1st EP「Orbit」Relese One-Man Tour 2027"
-   },
-   "artist": {
-    "ja": "森光奏太"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020189.php",
-   "id": 138
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-14",
-   "open": "18:00",
-   "start": "19:00",
-   "title": {
-    "ja": "日本武道館 試奏会"
-   },
-   "artist": {
-    "ja": "never young beach"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020322.php",
-   "id": 139
+   "id": 116
   },
   {
    "soldOut": false,
@@ -2769,8 +2355,8 @@
    "genre": "rock",
    "price": 2000,
    "priceText": "[open] 19:00 / [start] 19:30 [adv] \\2000 / [door] \\2500",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 140
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 117
   },
   {
    "soldOut": false,
@@ -2788,7 +2374,7 @@
    "price": 3850,
    "priceText": "￥3,850税込 ￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270114watanabe/",
-   "id": 141
+   "id": 118
   },
   {
    "soldOut": false,
@@ -2806,7 +2392,7 @@
    "price": 1800,
    "priceText": "OPEN：21:30 Entrance/ 1800yen (inc.1drink ticket)",
    "url": "https://www.metro.ne.jp/schedule/270114/",
-   "id": 142
+   "id": 119
   },
   {
    "soldOut": false,
@@ -2824,7 +2410,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e5%b9%b3%e4%ba%95%e5%ba%b8%e4%b8%80-prog-jazz-metal-band-9/",
-   "id": 143
+   "id": 120
   },
   {
    "soldOut": true,
@@ -2842,7 +2428,7 @@
    "price": 9000,
    "priceText": "ADV スタンディング ¥9,000(税込・ドリンクチャージ別) SOLD OUT",
    "url": "https://www.liquidroom.net/schedule/converge_20270115",
-   "id": 144
+   "id": 121
   },
   {
    "soldOut": false,
@@ -2859,8 +2445,8 @@
    "genre": "various",
    "price": 4800,
    "priceText": "ADV ￥4,800 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 145
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 122
   },
   {
    "soldOut": false,
@@ -2877,8 +2463,8 @@
    "genre": "rock",
    "price": 2000,
    "priceText": "[open] 18:30 / [start] 19:00 [adv] \\2000 / [door] \\2500",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 146
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 123
   },
   {
    "soldOut": false,
@@ -2896,7 +2482,7 @@
    "price": 2000,
    "priceText": "Start: 19:00 / Adv: ¥2,000 (D別) / Door: ¥2,500 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/15/rae-spoon-fromcanada-japan-tour-in-osaka/",
-   "id": 147
+   "id": 124
   },
   {
    "soldOut": false,
@@ -2914,7 +2500,7 @@
    "price": 3500,
    "priceText": "ADV.¥3500(+1D) DOOR.¥4000(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 148
+   "id": 125
   },
   {
    "soldOut": false,
@@ -2931,8 +2517,8 @@
    "genre": "various",
    "price": 5500,
    "priceText": "￥5,500 / 未定",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 149
+   "url": "https://janusosaka.com/schedule/",
+   "id": 126
   },
   {
    "soldOut": false,
@@ -2950,43 +2536,7 @@
    "price": 3850,
    "priceText": "￥3,850税込 ￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270115quintet/",
-   "id": 150
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-15",
-   "open": "19:00",
-   "start": "20:00",
-   "title": {
-    "ja": "FRIDAY NIGHT PLANS"
-   },
-   "artist": {
-    "ja": "Friday Night Plans / Ena"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020265.php",
-   "id": 151
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-15",
-   "open": "19:00",
-   "start": "20:00",
-   "title": {
-    "ja": "Bonbero ONE-MAN LIVE \"HideAway\""
-   },
-   "artist": {
-    "ja": "Bonbero with Band：Kaito Nakada (Gt.) / Keity (Ba.) / So Kanno (Dr.) / GUEST：ACE COOL / aimi / CHICO CARLITO / EMI MARIA / Kee Rooz / KENNY THE TOY"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020237.php",
-   "id": 152
+   "id": 127
   },
   {
    "soldOut": false,
@@ -3004,7 +2554,7 @@
    "price": 3000,
    "priceText": "OPEN：22:00 DOOR: ¥3,000+1D U22: ¥2,500+1D",
    "url": "https://www.metro.ne.jp/schedule/270115/",
-   "id": 153
+   "id": 128
   },
   {
    "soldOut": false,
@@ -3021,8 +2571,8 @@
    "genre": "various",
    "price": 7000,
    "priceText": "ADV ￥7,000 / DOOR ￥8,000",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 154
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 129
   },
   {
    "soldOut": false,
@@ -3040,25 +2590,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.unit-tokyo.com/schedule/15277/",
-   "id": 155
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-16",
-   "open": "12:00",
-   "start": "12:30",
-   "title": {
-    "ja": "1.5Kでよろ‼ - DELUXE Vol.1 -"
-   },
-   "artist": {
-    "ja": "YOLOZ / Merry BAD TUNE."
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020345.php",
-   "id": 156
+   "id": 130
   },
   {
    "soldOut": false,
@@ -3076,25 +2608,7 @@
    "price": 2500,
    "priceText": "￥2,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e6%9f%b3%e9%9a%bc%e4%b8%80trio/",
-   "id": 157
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-16",
-   "open": "16:00",
-   "start": "17:00",
-   "title": {
-    "ja": "ZOCX2026-2027冬ツアー「歩いてる、ずっと」"
-   },
-   "artist": {
-    "ja": "ZOCX"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020212.php",
-   "id": 158
+   "id": 131
   },
   {
    "soldOut": false,
@@ -3111,8 +2625,8 @@
    "genre": "various",
    "price": 5000,
    "priceText": "￥5,000 / ￥5,500",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 159
+   "url": "https://janusosaka.com/schedule/",
+   "id": 132
   },
   {
    "soldOut": false,
@@ -3130,7 +2644,7 @@
    "price": 4500,
    "priceText": "ADV ¥4,500(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/sabasister_20270116",
-   "id": 160
+   "id": 133
   },
   {
    "soldOut": false,
@@ -3148,7 +2662,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 161
+   "id": 134
   },
   {
    "soldOut": false,
@@ -3165,8 +2679,8 @@
    "genre": "rock",
    "price": 4000,
    "priceText": "[open] 18:00 / [start] 18:30 [adv] \\4000 / [door] \\4500",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 162
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 135
   },
   {
    "soldOut": false,
@@ -3184,25 +2698,7 @@
    "price": 8000,
    "priceText": "Start: 18:30 / Adv: ¥8,000 (D別) / Door: ¥9,000 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/16/archspire-bring-back-the-danger-japan-tour-2027/",
-   "id": 163
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-16",
-   "open": "18:00",
-   "start": "18:45",
-   "title": {
-    "ja": "夏目志穂生誕祭2027 〜幻日〜"
-   },
-   "artist": {
-    "ja": "Palette Parade / 夏目志穂"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020346.php",
-   "id": 164
+   "id": 136
   },
   {
    "soldOut": false,
@@ -3220,7 +2716,7 @@
    "price": 7700,
    "priceText": "前売り:￥7,700税込 ￥7,000＋税（1DRINK付) 当日: ￥8,250税込 ¥7,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270116roberts/",
-   "id": 165
+   "id": 137
   },
   {
    "soldOut": false,
@@ -3238,25 +2734,7 @@
    "price": null,
    "priceText": "OPEN：23:00 Door: 2500+1D U-23: 2000+1D",
    "url": "https://www.metro.ne.jp/schedule/270116/",
-   "id": 166
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-16",
-   "open": "23:30",
-   "start": "23:00",
-   "title": {
-    "ja": "field β"
-   },
-   "artist": {
-    "ja": "Aspara / DJ mew / Hamon / ast midori / 1093 / 春麗"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020323.php",
-   "id": 167
+   "id": 138
   },
   {
    "soldOut": false,
@@ -3274,7 +2752,7 @@
    "price": 3850,
    "priceText": "前売り:￥3,850税込 ￥3,500＋税（1DRINK付) 当日: ￥4,400税込 ￥4,000＋税（1DRINK付) 1部2部の通し券：前売￥6,050 当日￥6,600（１部２部1ドリンク付）",
    "url": "https://pit-inn.com/artist_live_info/270117hirutamura/",
-   "id": 168
+   "id": 139
   },
   {
    "soldOut": false,
@@ -3292,25 +2770,25 @@
    "price": 3000,
    "priceText": "Start: 17:00 / Adv: ¥3,000 (D別) / Door: ¥3,000 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/17/%e5%b8%b0%e3%81%a3%e3%81%a6%e3%81%8d%e3%81%9f%ef%bc%81%ef%bc%81%e7%ac%ac2%e5%9b%9e-%e5%8f%8d%e7%94%ba%e3%83%8a%e3%82%a4%e3%83%88%ef%bc%81%ef%bc%81/",
-   "id": 169
+   "id": 140
   },
   {
    "soldOut": false,
-   "venue": "wwwx",
+   "venue": "nano",
    "date": "2027-01-17",
    "open": "17:00",
    "start": "17:30",
    "title": {
-    "ja": "BugLug ONEMAN LIVE 「ワープ・ワンダー・ワールド・エックス」"
+    "ja": "ACIDSOUND.pre 色彩音楽vol.2"
    },
    "artist": {
-    "ja": "BugLug"
+    "ja": "JACK / Acro Box / A peace of cake / DISTRESS / Knup 9th / YAKIMON kids"
    },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020027.php",
-   "id": 170
+   "genre": "rock",
+   "price": 2500,
+   "priceText": "[open] 17:00 / [start] 17:30 [adv] \\2500 / [door] \\3000",
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 141
   },
   {
    "soldOut": false,
@@ -3328,7 +2806,7 @@
    "price": 8800,
    "priceText": "ADV 特典付チケット¥8,800(税込・ドリンクチャージ別) 一般¥5,300(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/sablehills_20270117",
-   "id": 171
+   "id": 142
   },
   {
    "soldOut": false,
@@ -3346,7 +2824,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 172
+   "id": 143
   },
   {
    "soldOut": false,
@@ -3364,7 +2842,7 @@
    "price": 3850,
    "priceText": "前売り:￥3,850税込 ￥3,500＋税（1DRINK付) 当日: ￥4,400税込 ￥4,000＋税（1DRINK付) 1部2部の通し券：前売￥6,050 当日￥6,600（１部２部1ドリンク付）",
    "url": "https://pit-inn.com/artist_live_info/270117yorutamura/",
-   "id": 173
+   "id": 144
   },
   {
    "soldOut": false,
@@ -3382,7 +2860,7 @@
    "price": 4500,
    "priceText": "OPEN：17:00 → 22:00 close Adv.(前売)¥4500+1D",
    "url": "https://www.metro.ne.jp/schedule/270117/",
-   "id": 174
+   "id": 145
   },
   {
    "soldOut": false,
@@ -3399,8 +2877,8 @@
    "genre": "various",
    "price": 4500,
    "priceText": "ADV ￥4,500 / DOOR ￥5,500",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 175
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 146
   },
   {
    "soldOut": false,
@@ -3418,7 +2896,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e5%8d%83%e8%91%89%e5%8f%b2%e7%b5%b5trio-8/",
-   "id": 176
+   "id": 147
   },
   {
    "soldOut": false,
@@ -3435,8 +2913,8 @@
    "genre": "various",
    "price": 4500,
    "priceText": "ADV ￥4,500 / DOOR ￥5,500",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 177
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 148
   },
   {
    "soldOut": false,
@@ -3454,7 +2932,7 @@
    "price": 2800,
    "priceText": "ADV.¥2800(+1D) DOOR.¥3300(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 178
+   "id": 149
   },
   {
    "soldOut": false,
@@ -3472,7 +2950,7 @@
    "price": 3850,
    "priceText": "￥3,850税込 ￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270118blacksheep/",
-   "id": 179
+   "id": 150
   },
   {
    "soldOut": false,
@@ -3490,7 +2968,7 @@
    "price": null,
    "priceText": "Start: 20:00 / Adv: ¥2DRINK制 / Door: ¥2DRINK制",
    "url": "https://socorefactory.com/schedule/2027/01/18/mix-core-factory-14/",
-   "id": 180
+   "id": 151
   },
   {
    "soldOut": false,
@@ -3508,7 +2986,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e5%b2%a9%e8%a6%8b%e7%b6%99%e5%90%betrio-2/",
-   "id": 181
+   "id": 152
   },
   {
    "soldOut": false,
@@ -3525,8 +3003,8 @@
    "genre": "various",
    "price": 2800,
    "priceText": "￥2,800 / ￥3,300",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 182
+   "url": "https://janusosaka.com/schedule/",
+   "id": 153
   },
   {
    "soldOut": false,
@@ -3544,25 +3022,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 183
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-19",
-   "open": "18:30",
-   "start": "19:00",
-   "title": {
-    "ja": "藤井優衣生誕祭2027 ~優衣・食・住・心〜"
-   },
-   "artist": {
-    "ja": "HzMe"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020270.php",
-   "id": 184
+   "id": 154
   },
   {
    "soldOut": false,
@@ -3580,7 +3040,7 @@
    "price": 4400,
    "priceText": "￥4,400税込 ￥4,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270119hashizume/",
-   "id": 185
+   "id": 155
   },
   {
    "soldOut": false,
@@ -3597,8 +3057,8 @@
    "genre": "various",
    "price": 4000,
    "priceText": "ADV ￥4,000 / DOOR ￥4,000",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 186
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 156
   },
   {
    "soldOut": false,
@@ -3616,7 +3076,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e6%9c%88%e5%88%8a-%e6%9e%97%e6%a0%84%e4%b8%801%e6%9c%88%e5%8f%b7-2/",
-   "id": 187
+   "id": 157
   },
   {
    "soldOut": false,
@@ -3634,7 +3094,7 @@
    "price": 12000,
    "priceText": "ADV 感謝の優先チケット：¥12,000(税込・ドリンクチャージ別) 一般チケット：¥3,000(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/kingsari_20270120",
-   "id": 188
+   "id": 158
   },
   {
    "soldOut": false,
@@ -3651,8 +3111,8 @@
    "genre": "rock",
    "price": 2000,
    "priceText": "[open] 18:00 / [start] 18:30 [adv] \\2000 / [door] \\2500",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 189
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 159
   },
   {
    "soldOut": false,
@@ -3670,25 +3130,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D) 学割.¥2000(+1D)※要学生証",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 190
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-20",
-   "open": "18:30",
-   "start": "19:00",
-   "title": {
-    "ja": "of BLUE LAB vol.13 by HOT STUFF"
-   },
-   "artist": {
-    "ja": "松澤在音 / ゴリラ祭ーズ / 岩崎桃子財団 / 来海"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020174.php",
-   "id": 191
+   "id": 160
   },
   {
    "soldOut": false,
@@ -3706,25 +3148,7 @@
    "price": 3300,
    "priceText": "￥3,300税込 ￥3,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270120ogaeri/",
-   "id": 192
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-20",
-   "open": "19:00",
-   "start": "19:30",
-   "title": {
-    "ja": "INDIE ASIA presents Son Lux Japan Tour 2027"
-   },
-   "artist": {
-    "ja": "Son Lux"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/019830.php",
-   "id": 193
+   "id": 161
   },
   {
    "soldOut": false,
@@ -3742,7 +3166,7 @@
    "price": 1000,
    "priceText": "Start: 20:00 / Adv: ¥1,000 (D込) / Door: ¥1,000 (D込)",
    "url": "https://socorefactory.com/schedule/2027/01/20/unruly/",
-   "id": 194
+   "id": 162
   },
   {
    "soldOut": false,
@@ -3760,7 +3184,7 @@
    "price": 1000,
    "priceText": "OPEN：22:00 charge 1000yen + 1drink order(600yen)",
    "url": "https://www.metro.ne.jp/schedule/270120/",
-   "id": 195
+   "id": 163
   },
   {
    "soldOut": false,
@@ -3778,7 +3202,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e5%ae%ae%e5%b4%8e%e5%8b%9d%e5%a4%ae%e3%82%ab%e3%83%ab%e3%83%86%e3%83%83%e3%83%88-40/",
-   "id": 196
+   "id": 164
   },
   {
    "soldOut": false,
@@ -3795,8 +3219,8 @@
    "genre": "various",
    "price": 6500,
    "priceText": "ADV 指定席：￥6,500 立見：￥5,500 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 197
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 165
   },
   {
    "soldOut": false,
@@ -3813,8 +3237,8 @@
    "genre": "rock",
    "price": 2500,
    "priceText": "[open] 18:30 / [start] 19:00 [adv] \\2500 / [door] \\3000",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 198
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 166
   },
   {
    "soldOut": false,
@@ -3832,7 +3256,7 @@
    "price": 8800,
    "priceText": "￥8,800税込 ￥8,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270121watanabe/",
-   "id": 199
+   "id": 167
   },
   {
    "soldOut": false,
@@ -3850,7 +3274,7 @@
    "price": 1000,
    "priceText": "Start: 19:00 / Adv: ¥1,000 (D込) / Door: ¥1,000 (D込)",
    "url": "https://socorefactory.com/schedule/2027/01/21/c%e2%89%92d-4/",
-   "id": 200
+   "id": 168
   },
   {
    "soldOut": false,
@@ -3868,25 +3292,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 201
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-21",
-   "open": "18:00",
-   "start": "19:00",
-   "title": {
-    "ja": "Gecko&Tokage Parade 1st One Man Tour \"Life/Reflection\""
-   },
-   "artist": {
-    "ja": "Gecko&Tokage Parade"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020118.php",
-   "id": 202
+   "id": 169
   },
   {
    "soldOut": false,
@@ -3904,7 +3310,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/tent-64/",
-   "id": 203
+   "id": 170
   },
   {
    "soldOut": false,
@@ -3921,8 +3327,8 @@
    "genre": "various",
    "price": 3000,
    "priceText": "ADV 一般：￥3,000 / DOOR ￥4,000",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 204
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 171
   },
   {
    "soldOut": false,
@@ -3939,8 +3345,8 @@
    "genre": "various",
    "price": 4000,
    "priceText": "￥4,000 / ￥4,500",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 205
+   "url": "https://janusosaka.com/schedule/",
+   "id": 172
   },
   {
    "soldOut": true,
@@ -3958,7 +3364,7 @@
    "price": 4500,
    "priceText": "ADV ¥4,500(税込・ドリンクチャージ別) SOLD OUT",
    "url": "https://www.liquidroom.net/schedule/dustbox_20270122",
-   "id": 206
+   "id": 173
   },
   {
    "soldOut": false,
@@ -3975,8 +3381,8 @@
    "genre": "rock",
    "price": 2500,
    "priceText": "[open] 18:30 / [start] 19:00 [adv] \\2500 / [door] \\3000",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 207
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 174
   },
   {
    "soldOut": false,
@@ -3994,7 +3400,7 @@
    "price": 8800,
    "priceText": "￥8,800税込 ￥8,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270122watanabe/",
-   "id": 208
+   "id": 175
   },
   {
    "soldOut": false,
@@ -4012,25 +3418,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 209
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-22",
-   "open": "19:00",
-   "start": "20:00",
-   "title": {
-    "ja": "Reichi 1st One Man Live"
-   },
-   "artist": {
-    "ja": "Reichi"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020272.php",
-   "id": 210
+   "id": 176
   },
   {
    "soldOut": false,
@@ -4048,7 +3436,7 @@
    "price": 2000,
    "priceText": "Start: 22:00 / Adv: ¥2,000 (D別) / Door: ¥2,000 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/22/andromeda-3/",
-   "id": 211
+   "id": 177
   },
   {
    "soldOut": false,
@@ -4066,7 +3454,7 @@
    "price": 2000,
    "priceText": "OPEN：22:30 ￥2,000 (1drink付き)",
    "url": "https://www.metro.ne.jp/schedule/270122/",
-   "id": 212
+   "id": 178
   },
   {
    "soldOut": false,
@@ -4084,7 +3472,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.unit-tokyo.com/schedule/14714/",
-   "id": 213
+   "id": 179
   },
   {
    "soldOut": false,
@@ -4101,8 +3489,8 @@
    "genre": "various",
    "price": 1000,
    "priceText": "￥1,000 / ￥2,000",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 214
+   "url": "https://janusosaka.com/schedule/",
+   "id": 180
   },
   {
    "soldOut": false,
@@ -4120,25 +3508,7 @@
    "price": 2500,
    "priceText": "￥2,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e3%80%8enew%e5%b4%96%e3%81%a3%e3%81%b7%e3%81%a1session%e3%80%8f-7/",
-   "id": 215
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-23",
-   "open": "16:00",
-   "start": "17:00",
-   "title": {
-    "ja": "BLOG MAGAZINE限定 キズ単独裏公演『睦⽉』"
-   },
-   "artist": {
-    "ja": "キズ"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020137.php",
-   "id": 216
+   "id": 181
   },
   {
    "soldOut": false,
@@ -4155,8 +3525,8 @@
    "genre": "various",
    "price": 8580,
    "priceText": "ADV ￥8,580 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 217
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 182
   },
   {
    "soldOut": false,
@@ -4173,8 +3543,8 @@
    "genre": "rock",
    "price": 3500,
    "priceText": "[open] 17:00 / [start] 17:30 [adv] \\3500 / [door] \\",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 218
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 183
   },
   {
    "soldOut": true,
@@ -4192,7 +3562,7 @@
    "price": null,
    "priceText": "OPEN：17:00 ｜START 18:00 ＜Thank You!! Sold Out!!＞",
    "url": "https://www.metro.ne.jp/schedule/270123a/",
-   "id": 219
+   "id": 184
   },
   {
    "soldOut": false,
@@ -4210,7 +3580,7 @@
    "price": 3500,
    "priceText": "Start: 18:30 / Adv: ¥3,500 (D別) / Door: ¥4,000 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/23/dead-by-inches-new-album-%e7%ac%91%e3%81%88%e3%81%aa%e3%81%84-release-tour-day-4/",
-   "id": 220
+   "id": 185
   },
   {
    "soldOut": false,
@@ -4228,7 +3598,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 221
+   "id": 186
   },
   {
    "soldOut": false,
@@ -4246,7 +3616,7 @@
    "price": 3850,
    "priceText": "￥3,850税込 ￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270123yolcu/",
-   "id": 222
+   "id": 187
   },
   {
    "soldOut": false,
@@ -4264,7 +3634,7 @@
    "price": 3000,
    "priceText": "OPEN：23:00 当日 ¥3,000+1D U-23 ¥2,500+1D",
    "url": "https://www.metro.ne.jp/schedule/270123b/",
-   "id": 223
+   "id": 188
   },
   {
    "soldOut": false,
@@ -4282,7 +3652,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.unit-tokyo.com/schedule/15797/",
-   "id": 224
+   "id": 189
   },
   {
    "soldOut": false,
@@ -4300,7 +3670,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.unit-tokyo.com/schedule/15759/",
-   "id": 225
+   "id": 190
   },
   {
    "soldOut": false,
@@ -4318,25 +3688,7 @@
    "price": 2500,
    "priceText": "￥2,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e9%87%8e%e6%9c%ac%e6%99%b4%e7%be%8etrio-13/",
-   "id": 226
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-24",
-   "open": "14:15",
-   "start": "15:00",
-   "title": {
-    "ja": "りんご娘×ライスボール 2MAN LIVE「シブヤノケヤグ3 - THE FINAL -」"
-   },
-   "artist": {
-    "ja": "りんご娘 / ライスボール"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020222.php",
-   "id": 227
+   "id": 191
   },
   {
    "soldOut": false,
@@ -4353,8 +3705,8 @@
    "genre": "rock",
    "price": 3000,
    "priceText": "[open] 16:30 / [start] 17:00 [adv] \\3000 / [door] \\3500",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 228
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 192
   },
   {
    "soldOut": false,
@@ -4372,7 +3724,7 @@
    "price": 3500,
    "priceText": "Start: 17:30 / Adv: ¥3,500 (D別) / Door: ¥4,000 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/24/in-amodel-room-surf-wax-osaka/",
-   "id": 229
+   "id": 193
   },
   {
    "soldOut": false,
@@ -4389,8 +3741,8 @@
    "genre": "various",
    "price": 6300,
    "priceText": "ADV スタンディング：¥6,300 U-22 スタンディング：¥5,000 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 230
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 194
   },
   {
    "soldOut": false,
@@ -4408,7 +3760,7 @@
    "price": 8800,
    "priceText": "ADV ¥8,800 (税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/hzettrio_20270124",
-   "id": 231
+   "id": 195
   },
   {
    "soldOut": false,
@@ -4426,7 +3778,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 232
+   "id": 196
   },
   {
    "soldOut": false,
@@ -4444,7 +3796,7 @@
    "price": 3300,
    "priceText": "￥3,300税込 ￥3,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270124mizutani/",
-   "id": 233
+   "id": 197
   },
   {
    "soldOut": false,
@@ -4462,7 +3814,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e5%a1%9a%e6%9c%ac%e7%be%8e%e6%a8%b9%ef%bc%86%e7%9f%b3%e4%ba%95%e6%99%ba%e5%a4%a7/",
-   "id": 234
+   "id": 198
   },
   {
    "soldOut": false,
@@ -4480,25 +3832,7 @@
    "price": 5000,
    "priceText": "ADV アップグレード(スタンディング)：¥5,000(税込・ドリンクチャージ別) 一般(スタンディング)：¥3,500(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/mms_20270125",
-   "id": 235
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-25",
-   "open": "17:45",
-   "start": "18:30",
-   "title": {
-    "ja": "OTONA CHILD.presents 『あけましてオトチル2027』"
-   },
-   "artist": {
-    "ja": "NANIMONO / AZATOY / hakanai"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020341.php",
-   "id": 236
+   "id": 199
   },
   {
    "soldOut": false,
@@ -4515,8 +3849,8 @@
    "genre": "various",
    "price": 2800,
    "priceText": "￥2,800 / ￥3,300",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 237
+   "url": "https://janusosaka.com/schedule/",
+   "id": 200
   },
   {
    "soldOut": false,
@@ -4534,25 +3868,7 @@
    "price": 2800,
    "priceText": "ADV.¥2800(+1D) DOOR.¥3300(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 238
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-25",
-   "open": "18:00",
-   "start": "19:00",
-   "title": {
-    "ja": "ODORI 1st ONEMAN LIVE"
-   },
-   "artist": {
-    "ja": "ODORI"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/019782.php",
-   "id": 239
+   "id": 201
   },
   {
    "soldOut": false,
@@ -4569,8 +3885,8 @@
    "genre": "various",
    "price": 1000,
    "priceText": "ADV 超早割通常券 : ￥1,000 江戸券 : ￥10,000 超江戸券 : ￥20,000 通常券 : ￥2,000 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 240
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 202
   },
   {
    "soldOut": false,
@@ -4588,7 +3904,7 @@
    "price": 4400,
    "priceText": "￥4,400税込 ￥4,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270125mizutani/",
-   "id": 241
+   "id": 203
   },
   {
    "soldOut": false,
@@ -4605,8 +3921,8 @@
    "genre": "rock",
    "price": 2500,
    "priceText": "[open] TBA / [start] TBA [adv] \\2500 / [door] \\3000",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 242
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 204
   },
   {
    "soldOut": false,
@@ -4624,7 +3940,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e4%b8%8a%e6%9d%89%e5%84%aabrazilian-jazz-quartet/",
-   "id": 243
+   "id": 205
   },
   {
    "soldOut": false,
@@ -4641,8 +3957,8 @@
    "genre": "various",
    "price": 5500,
    "priceText": "ADV ￥5,500 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 244
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 206
   },
   {
    "soldOut": false,
@@ -4660,7 +3976,7 @@
    "price": 50000,
    "priceText": "ADV SSチケット ¥50,000(税込・ドリンクチャージ別)Sチケット ¥5,000(税込・ドリンクチャージ別) Aチケット ¥1,000(税込・ドリンクチャージ別) カメラ席チケット ¥15,000(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/meowmew_20270126",
-   "id": 245
+   "id": 207
   },
   {
    "soldOut": false,
@@ -4678,7 +3994,7 @@
    "price": 4000,
    "priceText": "ADV.¥4000(+1D) DOOR.¥4500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 246
+   "id": 208
   },
   {
    "soldOut": false,
@@ -4696,25 +4012,7 @@
    "price": 3850,
    "priceText": "￥3,850税込 ￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270126mine/",
-   "id": 247
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-26",
-   "open": "18:30",
-   "start": "19:30",
-   "title": {
-    "ja": "霊障通信 vol.1"
-   },
-   "artist": {
-    "ja": "moreru / 明日の叙景"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020153.php",
-   "id": 248
+   "id": 209
   },
   {
    "soldOut": false,
@@ -4732,7 +4030,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e7%ac%ac%e4%b9%9d%e5%9b%9eaas%e6%96%b0%e6%98%a5%e3%82%b9%e3%83%9a%e3%82%b7%e3%83%a3%e3%83%ab%e5%a4%a7%e6%96%b0%e5%b9%b4%e4%bc%9a%ef%bc%81%ef%bc%81%ef%bc%81%ef%bc%81%ef%bc%81%ef%bc%81/",
-   "id": 249
+   "id": 210
   },
   {
    "soldOut": false,
@@ -4749,8 +4047,8 @@
    "genre": "various",
    "price": 13000,
    "priceText": "ADV ￥13,000 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 250
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 211
   },
   {
    "soldOut": false,
@@ -4768,7 +4066,7 @@
    "price": 4500,
    "priceText": "ADV ¥4,500(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/thebercedesmenz_20270127",
-   "id": 251
+   "id": 212
   },
   {
    "soldOut": false,
@@ -4786,7 +4084,7 @@
    "price": 2800,
    "priceText": "ADV.¥2800(+1D) DOOR.¥3300(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 252
+   "id": 213
   },
   {
    "soldOut": false,
@@ -4803,8 +4101,8 @@
    "genre": "rock",
    "price": 2000,
    "priceText": "[open] 19:00 / [start] 19:30 [adv] \\2000 / [door] \\2500",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 253
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 214
   },
   {
    "soldOut": false,
@@ -4822,25 +4120,7 @@
    "price": 3300,
    "priceText": "￥3,300税込 ￥3,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270127kano/",
-   "id": 254
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-27",
-   "open": "18:30",
-   "start": "19:30",
-   "title": {
-    "ja": "Billy Laurent Oneman Live ”pride.2”"
-   },
-   "artist": {
-    "ja": "Billy Laurent / AIRIE / CHICO CARLITO / ELIONE / Smartt / VILLSHANA / who28"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020210.php",
-   "id": 255
+   "id": 215
   },
   {
    "soldOut": false,
@@ -4858,7 +4138,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.unit-tokyo.com/schedule/15519/",
-   "id": 256
+   "id": 216
   },
   {
    "soldOut": false,
@@ -4876,7 +4156,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e7%9f%b3%e5%b4%8e-%e5%bf%8dtrio-28/",
-   "id": 257
+   "id": 217
   },
   {
    "soldOut": true,
@@ -4893,8 +4173,8 @@
    "genre": "various",
    "price": null,
    "priceText": "ADV SOLD OUT",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 258
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 218
   },
   {
    "soldOut": false,
@@ -4912,7 +4192,7 @@
    "price": 5500,
    "priceText": "ADV ¥5,500(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/cidergirl_20270128",
-   "id": 259
+   "id": 219
   },
   {
    "soldOut": false,
@@ -4930,7 +4210,7 @@
    "price": 2000,
    "priceText": "OPEN：19:00 Door: 2000yen inc.1drink",
    "url": "https://www.metro.ne.jp/schedule/270128/",
-   "id": 260
+   "id": 220
   },
   {
    "soldOut": false,
@@ -4947,8 +4227,8 @@
    "genre": "rock",
    "price": 2000,
    "priceText": "[open] 18:30 / [start] 19:00 [adv] \\2000 / [door] \\2500",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 261
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 221
   },
   {
    "soldOut": false,
@@ -4966,7 +4246,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 262
+   "id": 222
   },
   {
    "soldOut": false,
@@ -4984,43 +4264,7 @@
    "price": 4400,
    "priceText": "￥4,400税込 ￥4,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270128okazawa/",
-   "id": 263
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-28",
-   "open": "19:00",
-   "start": "20:00",
-   "title": {
-    "ja": "WWW presents 寺久保伶矢 One-Man Live \"DUAL V\""
-   },
-   "artist": {
-    "ja": "寺久保伶矢 with Band：Kaito Nakada(Gt.) / Sora Ichikawa(Key.) / Bandy(Ba.) / Takuto Yamachika(Drs.) / GUEST：REJAY / Skaai"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020142.php",
-   "id": 264
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-28",
-   "open": "19:00",
-   "start": "20:00",
-   "title": {
-    "ja": "WWW presents 〈XX〉『HARKA × ENEL』"
-   },
-   "artist": {
-    "ja": "HARKA｜ENEL"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020289.php",
-   "id": 265
+   "id": 223
   },
   {
    "soldOut": false,
@@ -5038,7 +4282,7 @@
    "price": null,
    "priceText": null,
    "url": "https://www.unit-tokyo.com/schedule/15324/",
-   "id": 266
+   "id": 224
   },
   {
    "soldOut": false,
@@ -5056,7 +4300,7 @@
    "price": 2000,
    "priceText": "￥2,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e5%b1%b1%e4%b8%8b%e7%9c%9f%e7%90%86%e3%82%ab%e3%83%ab%e3%83%86%e3%83%83%e3%83%88-38/",
-   "id": 267
+   "id": 225
   },
   {
    "soldOut": false,
@@ -5073,8 +4317,8 @@
    "genre": "various",
    "price": 6000,
    "priceText": "ADV STANDING：￥6,000 Under22：￥5,000 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 268
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 226
   },
   {
    "soldOut": false,
@@ -5092,7 +4336,7 @@
    "price": 5800,
    "priceText": "ADV 一般：¥5,800 (税込・ドリンクチャージ別) 学割：¥4,000 (税込・ドリンクチャージ別)※学⽣証を⼊場時にご提⽰ください。",
    "url": "https://www.liquidroom.net/schedule/daoko_20270129",
-   "id": 269
+   "id": 227
   },
   {
    "soldOut": false,
@@ -5109,8 +4353,8 @@
    "genre": "rock",
    "price": 1000,
    "priceText": "[open] 19:00 / [start] [adv] \\1000w.1drink / [door] \\",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 270
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 228
   },
   {
    "soldOut": false,
@@ -5128,7 +4372,7 @@
    "price": 2800,
    "priceText": "ADV.¥2800(+1D) DOOR.¥3300(+1D)",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 271
+   "id": 229
   },
   {
    "soldOut": false,
@@ -5146,25 +4390,7 @@
    "price": 4400,
    "priceText": "￥4,400税込 ￥4,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270129matsubara/",
-   "id": 272
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-29",
-   "open": "18:30",
-   "start": "19:30",
-   "title": {
-    "ja": "アマイワナ ONE MAN LIVE「BUFFET」"
-   },
-   "artist": {
-    "ja": "アマイワナ"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020295.php",
-   "id": 273
+   "id": 230
   },
   {
    "soldOut": false,
@@ -5182,7 +4408,7 @@
    "price": 5500,
    "priceText": "OPEN：22:00 前売 ¥5,500＋1D 当日 ¥6,000＋1D",
    "url": "https://www.metro.ne.jp/schedule/270129/",
-   "id": 274
+   "id": 231
   },
   {
    "soldOut": false,
@@ -5200,7 +4426,7 @@
    "price": 2000,
    "priceText": "Start: 23:00 / Adv: ¥2,000 (D別) / Door: ¥2,000 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/29/cabin-2/",
-   "id": 275
+   "id": 232
   },
   {
    "soldOut": false,
@@ -5218,7 +4444,7 @@
    "price": 7000,
    "priceText": "ADV スタンディング ¥7,000(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/watson_20270130",
-   "id": 276
+   "id": 233
   },
   {
    "soldOut": false,
@@ -5236,7 +4462,7 @@
    "price": 3500,
    "priceText": "￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/%e5%90%be%e5%a6%bb%e5%85%89%e8%89%af%ef%bc%8b%e8%97%a4%e4%ba%95%e5%ba%b7%e4%b8%80%e3%83%96%e3%83%ab%e3%83%bc%e3%82%b9%e3%82%bb%e3%83%83%e3%82%b7%e3%83%a7%e3%83%b3/",
-   "id": 277
+   "id": 234
   },
   {
    "soldOut": false,
@@ -5253,8 +4479,8 @@
    "genre": "various",
    "price": 3000,
    "priceText": "￥3,000 / ￥3,500",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 278
+   "url": "https://janusosaka.com/schedule/",
+   "id": 235
   },
   {
    "soldOut": false,
@@ -5272,7 +4498,7 @@
    "price": 3500,
    "priceText": "OPEN：15:30 START : 16:00 前売 : ¥3,500+1D 当日：￥4,000+1D",
    "url": "https://www.metro.ne.jp/schedule/270130a/",
-   "id": 279
+   "id": 236
   },
   {
    "soldOut": false,
@@ -5290,25 +4516,7 @@
    "price": 4000,
    "priceText": "Start: 17:30 / Adv: ¥4,000 (D別) / Door: ¥4,500 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/30/%e7%94%9f%e5%89%8d%e8%91%ac-%e6%8b%be%e5%8f%82%e5%91%a8%e5%bf%8c/",
-   "id": 280
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-30",
-   "open": "16:30",
-   "start": "17:30",
-   "title": {
-    "ja": "ザ・おめでたズ presents あけましておめでたズ2027"
-   },
-   "artist": {
-    "ja": "ザ・おめでたズ / 民謡クルセイダーズ / mizunotabibito"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020112.php",
-   "id": 281
+   "id": 237
   },
   {
    "soldOut": false,
@@ -5325,8 +4533,8 @@
    "genre": "various",
    "price": 4800,
    "priceText": "ADV ￥4,800 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 282
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 238
   },
   {
    "soldOut": false,
@@ -5344,7 +4552,7 @@
    "price": 4500,
    "priceText": "ADV ¥4,500(税込・ドリンクチャージ別)",
    "url": "https://www.liquidroom.net/schedule/himegoto_20270130",
-   "id": 283
+   "id": 239
   },
   {
    "soldOut": false,
@@ -5361,8 +4569,8 @@
    "genre": "rock",
    "price": 3500,
    "priceText": "[open] 17:30 / [start] LIVEstart 18:00 [adv] \\3500 / [door] \\",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 284
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 240
   },
   {
    "soldOut": false,
@@ -5380,7 +4588,7 @@
    "price": 3000,
    "priceText": "ADV.¥3000(+1D) DOOR.¥3500(+1D) 学割.¥2000(+1D)※要学生証",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 285
+   "id": 241
   },
   {
    "soldOut": false,
@@ -5398,25 +4606,7 @@
    "price": 4950,
    "priceText": "￥4,950税込 ￥4,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270130katakura/",
-   "id": 286
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-30",
-   "open": "23:30",
-   "start": "23:30",
-   "title": {
-    "ja": "House of Jade Presents \"Till Yawuh - Hoodina EP\" Release Party"
-   },
-   "artist": {
-    "ja": "Till Yawuh / Yuki Maekawa / Taigo / XTAL / Takuya Matsumoto"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020260.php",
-   "id": 287
+   "id": 242
   },
   {
    "soldOut": false,
@@ -5434,7 +4624,7 @@
    "price": null,
    "priceText": null,
    "url": "https://pit-inn.com/artist_live_info/%e3%83%ac%e3%83%b3%e3%82%bf%e3%83%ab-104/",
-   "id": 288
+   "id": 243
   },
   {
    "soldOut": false,
@@ -5451,26 +4641,8 @@
    "genre": "various",
    "price": 4500,
    "priceText": "￥4,500 / ￥5,500",
-   "url": "https://janusosaka.com/schedule/2027-01",
-   "id": 289
-  },
-  {
-   "soldOut": false,
-   "venue": "wwwx",
-   "date": "2027-01-31",
-   "open": "14:00",
-   "start": "14:30",
-   "title": {
-    "ja": "Gran☆Ciel 9th one-man live -Never End-"
-   },
-   "artist": {
-    "ja": "Gran☆Ciel"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020324.php",
-   "id": 290
+   "url": "https://janusosaka.com/schedule/",
+   "id": 244
   },
   {
    "soldOut": false,
@@ -5487,8 +4659,8 @@
    "genre": "various",
    "price": 5900,
    "priceText": "ADV ￥5,900 / DOOR 未定",
-   "url": "https://bigcat-live.com/2027/01",
-   "id": 291
+   "url": "https://bigcat-live.com/schedule/",
+   "id": 245
   },
   {
    "soldOut": false,
@@ -5506,7 +4678,7 @@
    "price": 2500,
    "priceText": "Start: 17:00 / Adv: ¥2,500 (D別) / Door: ¥3,000 (D別)",
    "url": "https://socorefactory.com/schedule/2027/01/31/someday-15/",
-   "id": 292
+   "id": 246
   },
   {
    "soldOut": false,
@@ -5523,26 +4695,8 @@
    "genre": "rock",
    "price": 4500,
    "priceText": "[open] 17:30 / [start] 18:00 [adv] \\4500 / [door] \\",
-   "url": "http://livehouse-nano.com/schedule_next.php",
-   "id": 293
-  },
-  {
-   "soldOut": false,
-   "venue": "www",
-   "date": "2027-01-31",
-   "open": "17:30",
-   "start": "18:00",
-   "title": {
-    "ja": "KOHAKU 1st ONEMAN TOUR\"琥珀の灯\""
-   },
-   "artist": {
-    "ja": "KOHAKU"
-   },
-   "genre": "various",
-   "price": null,
-   "priceText": null,
-   "url": "https://www-shibuya.jp/schedule/020098.php",
-   "id": 294
+   "url": "http://livehouse-nano.com/schedule.php",
+   "id": 247
   },
   {
    "soldOut": false,
@@ -5560,7 +4714,7 @@
    "price": 2500,
    "priceText": "OPEN：19:00 Door:¥2,500＋1D Adv ¥2,000+1D",
    "url": "https://www.metro.ne.jp/schedule/270131/",
-   "id": 295
+   "id": 248
   },
   {
    "soldOut": false,
@@ -5578,7 +4732,7 @@
    "price": 3500,
    "priceText": "ADV.¥3500(+1D) DOOR.¥4000(+1D) U25.¥2500(+1D) ※要身分証",
    "url": "https://www.ufoclub.jp/schedule/next-month/",
-   "id": 296
+   "id": 249
   },
   {
    "soldOut": false,
@@ -5596,7 +4750,43 @@
    "price": 4000,
    "priceText": "￥4,000（1ドリンク付）",
    "url": "https://pit-inn.com/artist_live_info/270131komuro/",
-   "id": 297
+   "id": 250
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-01",
+   "open": "18:00",
+   "start": "18:30",
+   "title": {
+    "ja": "10 YEARS！500 UPDATES！"
+   },
+   "artist": {
+    "ja": "キラキラポップジャパン Vol.1"
+   },
+   "genre": "various",
+   "price": 5800,
+   "priceText": "ADV オールスタンディング ¥5,800(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/kirakirapopjapan_20270201",
+   "id": 251
+  },
+  {
+   "soldOut": false,
+   "venue": "socore",
+   "date": "2027-02-01",
+   "open": "18:30",
+   "start": "18:30",
+   "title": {
+    "ja": "Mariwo ＆ Hankyovain 『開発公園』 Live at Socore Factory 2026.06.27. 作品リリース記念即売会"
+   },
+   "artist": {
+    "ja": "■Shop EM RECORDS ■Talk Mariwo ＆ Hankyovain ■Live NICKELMAN Chanmori ■Dj oboco Dick Hunter 実弾 ■Food BROWN"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": "Start: 18:30 / Adv: ¥FREE (1DRINKオーダー) / Door: ¥FREE (1DRINKオーダー)",
+   "url": "https://socorefactory.com/schedule/2027/02/01/mariwo-%ef%bc%86-hankyovain-%e3%80%8e%e9%96%8b%e7%99%ba%e5%85%ac%e5%9c%92%e3%80%8f-live-at-socore-factory-2026-06-27-%e4%bd%9c%e5%93%81%e3%83%aa%e3%83%aa%e3%83%bc%e3%82%b9%e8%a8%98%e5%bf%b5%e5%8d%b3/",
+   "id": 252
   },
   {
    "soldOut": false,
@@ -5614,7 +4804,79 @@
    "price": 4400,
    "priceText": "￥4,400税込 ￥4,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270201shibusa/",
-   "id": 298
+   "id": 253
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-02",
+   "open": "17:45",
+   "start": "18:30",
+   "title": {
+    "ja": "むげんこんぜ 2ndANNIVERSARY LIVE”まじかるちゅ〜ん”"
+   },
+   "artist": {
+    "ja": "むげんこんぜ"
+   },
+   "genre": "various",
+   "price": 30000,
+   "priceText": "ADV VIP：￥30,000 撮影：￥2,000 優先：￥2,000 一般：￥500 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 254
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-02",
+   "open": "18:00",
+   "start": "18:30",
+   "title": {
+    "ja": "10 YEARS！500 UPDATES！"
+   },
+   "artist": {
+    "ja": "キラキラポップジャパン Vol.2"
+   },
+   "genre": "various",
+   "price": 5800,
+   "priceText": "ADV オールスタンディング ¥5,800(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/kirakirapopjapan_20270202",
+   "id": 255
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-02",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "Flutterby Color Acoustic Night"
+   },
+   "artist": {
+    "ja": "OKYO / カラサワユア / 橘田ほのか / 茉寿 / milo."
+   },
+   "genre": "various",
+   "price": 2800,
+   "priceText": "￥2,800 / ￥3,300",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 256
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-02",
+   "open": "18:15",
+   "start": "19:00",
+   "title": {
+    "ja": "鬼灯寄席"
+   },
+   "artist": {
+    "ja": "鬼の右腕 / DONTEQQA / 春風亭与いち"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020180.php",
+   "id": 257
   },
   {
    "soldOut": false,
@@ -5632,7 +4894,97 @@
    "price": 3300,
    "priceText": "￥3,300税込 ￥3,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270202yoshimoto/",
-   "id": 299
+   "id": 258
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-03",
+   "open": "18:15",
+   "start": null,
+   "title": {
+    "ja": "2027 Road to PACIFICO YOKOHAMA 〜Two Man Live Series〜 「CiON's Love Call」"
+   },
+   "artist": {
+    "ja": "CiON / 甘い暴力"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15777/",
+   "id": 259
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-03",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "感情線は時をこえて1周年ワンマンライブ『ーノチハレ。』"
+   },
+   "artist": {
+    "ja": "感情線は時をこえて"
+   },
+   "genre": "various",
+   "price": 1000,
+   "priceText": "￥1,000 / 未定",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 260
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-03",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "CLUB HIGH PARTY 2027"
+   },
+   "artist": {
+    "ja": "シンガーズハイ"
+   },
+   "genre": "various",
+   "price": 5500,
+   "priceText": "ADV スタンディング ¥5,500(税込・ドリンク代別・整理番号付き)",
+   "url": "https://www.liquidroom.net/schedule/singershigh_20270203",
+   "id": 261
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-03",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "Pass The Peas"
+   },
+   "artist": {
+    "ja": "THE MYHALLEY Ⅱ / Atomic Stooges / the blue sundays / スープレックスプレイテニス"
+   },
+   "genre": "rock",
+   "price": 2000,
+   "priceText": "[open] 18:30 / [start] 19:00 [adv] \\2000 / [door] \\2500",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 262
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-03",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "AKi BIRTHDAY LIVE 2027 「-THE BIRTHDAY-」"
+   },
+   "artist": {
+    "ja": "Aki"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020319.php",
+   "id": 263
   },
   {
    "soldOut": false,
@@ -5650,7 +5002,115 @@
    "price": 7700,
    "priceText": "￥7,700税込 ￥7,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270203hino/",
-   "id": 300
+   "id": 264
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-04",
+   "open": "17:30",
+   "start": null,
+   "title": {
+    "ja": "絶対アイドル宣言 〜10年目もまゆに恋できるよね？〜"
+   },
+   "artist": {
+    "ja": "栗原舞優"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15740/",
+   "id": 265
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-04",
+   "open": "17:30",
+   "start": "18:30",
+   "title": {
+    "ja": "BUZZ STAR TOUR 2027"
+   },
+   "artist": {
+    "ja": "カネヨリマサル / Laughing Hick / reGretGirl 【O.A.】 月追う彼方"
+   },
+   "genre": "various",
+   "price": 5500,
+   "priceText": "ADV ￥5,500 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 266
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-04",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "Fab.4"
+   },
+   "artist": {
+    "ja": "JANOMES / Massclub / Gill Snatch / D'ypcys"
+   },
+   "genre": "various",
+   "price": 3000,
+   "priceText": "￥3,000 / ￥3,500",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 267
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-04",
+   "open": "18:15",
+   "start": "19:00",
+   "title": {
+    "ja": "「GRIOTTO」"
+   },
+   "artist": {
+    "ja": "KANA-BOON / NELKE"
+   },
+   "genre": "various",
+   "price": 4800,
+   "priceText": "ADV ¥4,800(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/griotto_20270204",
+   "id": 268
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-04",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "(heavenly)"
+   },
+   "artist": {
+    "ja": "礼菜(エダワカレ) / She Side Ship / EAT NIGHT LUNCH / KITANO REM"
+   },
+   "genre": "rock",
+   "price": 2000,
+   "priceText": "[open] 18:30 / [start] 19:00 [adv] \\2000 / [door] \\2500",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 269
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-04",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "KEVIN MORBY JAPAN TOUR 2027"
+   },
+   "artist": {
+    "ja": "KEVIN MORBY (BAND SET)"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020236.php",
+   "id": 270
   },
   {
    "soldOut": false,
@@ -5668,7 +5128,7 @@
    "price": 5500,
    "priceText": "前売り:￥5,500税込 ￥5,000＋税（1DRINK付) 当日: ￥6,050税込 ￥5,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270204kikuchi/",
-   "id": 301
+   "id": 271
   },
   {
    "soldOut": false,
@@ -5686,7 +5146,61 @@
    "price": 1700,
    "priceText": "OPEN：22:00 Entrance/1700yen(inc.1drink ticket)",
    "url": "https://www.metro.ne.jp/schedule/270204/",
-   "id": 302
+   "id": 272
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-05",
+   "open": "18:15",
+   "start": null,
+   "title": {
+    "ja": "Play.Goose 東名阪TOUR 『PLAYTOPIA TOUR 2027』"
+   },
+   "artist": {
+    "ja": "Play.Goose"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15483/",
+   "id": 273
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-05",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "My Private Beat"
+   },
+   "artist": {
+    "ja": "Moonfeeder(POL) / Wojciech Ślefarski(POL) / City Lizard / AiR NiKAr / Holism"
+   },
+   "genre": "rock",
+   "price": 2000,
+   "priceText": "[open] 18:30 / [start] 19:00 [adv] \\2000 / [door] \\2500",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 274
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-05",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "ningen_ryoko_2027"
+   },
+   "artist": {
+    "ja": "崎山蒼志 / 吉澤嘉代子"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020200.php",
+   "id": 275
   },
   {
    "soldOut": false,
@@ -5704,7 +5218,25 @@
    "price": 3850,
    "priceText": "￥3,850税込 ￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270205ogaeriinoue/",
-   "id": 303
+   "id": 276
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-05",
+   "open": "18:30",
+   "start": "19:30",
+   "title": {
+    "ja": "WWW presents ODETRASH ONE MAN LIVE『Z』"
+   },
+   "artist": {
+    "ja": "ODETRASH"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020313.php",
+   "id": 277
   },
   {
    "soldOut": false,
@@ -5722,7 +5254,169 @@
    "price": 2500,
    "priceText": "OPEN：22:00 DOOR:¥2,500 ADV:¥2,000 All Without 1 Drink",
    "url": "https://www.metro.ne.jp/schedule/270205/",
-   "id": 304
+   "id": 278
+  },
+  {
+   "soldOut": false,
+   "venue": "socore",
+   "date": "2027-02-05",
+   "open": "23:00",
+   "start": "23:00",
+   "title": {
+    "ja": "TURTLE HEAD 4th Anniversary"
+   },
+   "artist": {
+    "ja": "■GUEST LIVE 茂千代 ■GUEST DJ SOOMA ■LIVE GENIE jiyujin dash ■DJ's KHATS POPO SYUNTA ■LIVE Art MIRA ■FOOD Kitchen P-nuts"
+   },
+   "genre": "various",
+   "price": 1000,
+   "priceText": "Start: 23:00 / Adv: ¥1,000 (D別) / Door: ¥1,500 (D別)",
+   "url": "https://socorefactory.com/schedule/2027/02/05/turtle-head-4th-anniversary/",
+   "id": 279
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-05",
+   "open": "24:00",
+   "start": "24:00",
+   "title": {
+    "ja": "WWW × LRL Presents THE CORNER SPECIAL"
+   },
+   "artist": {
+    "ja": "THE CORNER SPECIAL"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020248.php",
+   "id": 280
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-06",
+   "open": "11:30",
+   "start": "12:00",
+   "title": {
+    "ja": "曾我泰久 LIVE TOUR ～ 64歳になってもバレンタインデーは"
+   },
+   "artist": {
+    "ja": "曾我泰久 ピアノ：野口JABBA久和"
+   },
+   "genre": "various",
+   "price": 6500,
+   "priceText": "￥6,500 / ￥7,000",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 281
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-06",
+   "open": "16:00",
+   "start": "16:45",
+   "title": {
+    "ja": "para de casa 15th anniversary \"ESSLECTION 2027\""
+   },
+   "artist": {
+    "ja": "AFRO PARKER / 西恵利香 / YONA YONA WEEKENDERS / wnfu"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020254.php",
+   "id": 282
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-06",
+   "open": "16:30",
+   "start": "17:00",
+   "title": {
+    "ja": "GANMI LIVE TOUR 2027 “WE DON’T STAY”"
+   },
+   "artist": {
+    "ja": "GANMI ■Featuring Guest Bestted"
+   },
+   "genre": "various",
+   "price": 6000,
+   "priceText": "ADV 一般 : ￥6,000 学割：￥5,000 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 283
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-06",
+   "open": "17:00",
+   "start": "17:30",
+   "title": {
+    "ja": "Live世界の砂場から"
+   },
+   "artist": {
+    "ja": "砂場（ウエスト） / teiichi / caico / azure / 吉凶わからず、"
+   },
+   "genre": "rock",
+   "price": 3000,
+   "priceText": "[open] 17:00 / [start] 17:30 [adv] \\3000 / [door] \\3500",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 284
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-06",
+   "open": "17:30",
+   "start": "18:00",
+   "title": {
+    "ja": "スムルース令和八年度ONEMAN LIVE"
+   },
+   "artist": {
+    "ja": "スムルース (ワンマン)"
+   },
+   "genre": "various",
+   "price": 4000,
+   "priceText": "￥4,000 / ￥4,500",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 285
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-06",
+   "open": "17:00",
+   "start": "18:00",
+   "title": {
+    "ja": "PENGUIN RESEARCH SPACE × SPICE TOUR"
+   },
+   "artist": {
+    "ja": "PENGUIN RESEARCH"
+   },
+   "genre": "various",
+   "price": 7000,
+   "priceText": "ADV グッズ付 ¥7,000(税込・ドリンクチャージ別)¥5,200(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/penguinresearch_20270206",
+   "id": 286
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-06",
+   "open": "18:15",
+   "start": "19:00",
+   "title": {
+    "ja": "Cosmic Mauve First One Man Live「Summer is Tender. Like Family.」"
+   },
+   "artist": {
+    "ja": "Cosmic Mauve"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020064.php",
+   "id": 287
   },
   {
    "soldOut": false,
@@ -5740,7 +5434,7 @@
    "price": 3300,
    "priceText": "￥3,300税込 ￥3,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270206watanabemarty/",
-   "id": 305
+   "id": 288
   },
   {
    "soldOut": false,
@@ -5758,7 +5452,133 @@
    "price": 4000,
    "priceText": "OPEN：23:00 ¥4,000＋1D",
    "url": "https://www.metro.ne.jp/schedule/270206/",
-   "id": 306
+   "id": 289
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-06",
+   "open": "23:30",
+   "start": "23:30",
+   "title": {
+    "ja": "-All Night Long-"
+   },
+   "artist": {
+    "ja": "FELINE"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020325.php",
+   "id": 290
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-07",
+   "open": "15:30",
+   "start": null,
+   "title": {
+    "ja": "Level Up Club presents スナックエイル Live Tour"
+   },
+   "artist": {
+    "ja": "eill"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15489/",
+   "id": 291
+  },
+  {
+   "soldOut": false,
+   "venue": "socore",
+   "date": "2027-02-07",
+   "open": "13:00",
+   "start": "13:00",
+   "title": {
+    "ja": "CHONKBOMB vol.1"
+   },
+   "artist": {
+    "ja": "■judge Akinobu (Kannoma) こうしゅう (Trioroll/denlce) 賢親 (Chen Ma Team/鴎威/dip BATTLES) ■DJ Endorphin (DUGOUT) ■MC Ayu (sArracEnia/真鯵) ■Flyer Designed by Strayachips KOTA"
+   },
+   "genre": "various",
+   "price": 3500,
+   "priceText": "Start: 13:00 / Adv: ¥3,500 (D別) / Door: ¥3,500 (D別)",
+   "url": "https://socorefactory.com/schedule/2027/02/07/chonkbomb/",
+   "id": 292
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-07",
+   "open": "16:00",
+   "start": "16:45",
+   "title": {
+    "ja": "ティンカーベル初野・tink生誕祭 大道徳"
+   },
+   "artist": {
+    "ja": "ティンカーベル初野 / 色々な十字架 / 茶封筒"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020339.php",
+   "id": 293
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-07",
+   "open": "16:15",
+   "start": "17:00",
+   "title": {
+    "ja": "LIVE TOUR 2026-2027 LOSTRANGER"
+   },
+   "artist": {
+    "ja": "OKAMOTO’S"
+   },
+   "genre": "various",
+   "price": 5800,
+   "priceText": "ADV ￥5,800 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 294
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-07",
+   "open": "16:45",
+   "start": "17:30",
+   "title": {
+    "ja": "Broken my toybox [Live Tour 2026 - 2027] 箱庭へようこそ〜ジオラマを抜け出して〜"
+   },
+   "artist": {
+    "ja": "Broken my toybox"
+   },
+   "genre": "various",
+   "price": 4500,
+   "priceText": "￥4,500 / ￥5,000",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 295
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-07",
+   "open": "17:00",
+   "start": "17:30",
+   "title": {
+    "ja": "Mama Rag presents『Bon Collage"
+   },
+   "artist": {
+    "ja": "Mama Rag / 吉田省念×伊藤大地"
+   },
+   "genre": "rock",
+   "price": 3500,
+   "priceText": "[open] 17:00 / [start] 17:30 [adv] \\3500 / [door] \\4000",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 296
   },
   {
    "soldOut": false,
@@ -5776,7 +5596,7 @@
    "price": 2500,
    "priceText": "OPEN：17:30 ｜START 18:00 予約 2,500円＋1D 当日 3,000円＋1D",
    "url": "https://www.metro.ne.jp/schedule/270207/",
-   "id": 307
+   "id": 297
   },
   {
    "soldOut": false,
@@ -5794,7 +5614,25 @@
    "price": 4400,
    "priceText": "￥4,400税込 ￥4,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270207virtual/",
-   "id": 308
+   "id": 298
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-08",
+   "open": "18:00",
+   "start": null,
+   "title": {
+    "ja": "Flip Flop Records & Nick Brine & SAHAJi Presents Tom Meighan & SAHAJi Live in Tokyo'27"
+   },
+   "artist": {
+    "ja": "TOM MEIGHAN / AZIZ IBRAHIM / SAHAJi / NICK BRINE"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15387/",
+   "id": 299
   },
   {
    "soldOut": false,
@@ -5812,7 +5650,97 @@
    "price": 5000,
    "priceText": "￥5,000（1ドリンク付）",
    "url": "https://pit-inn.com/artist_live_info/270208far-east/",
-   "id": 309
+   "id": 300
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-09",
+   "open": "18:00",
+   "start": null,
+   "title": {
+    "ja": "Flip Flop Records & Nick Brine & SAHAJi Presents Tom Meighan & SAHAJi Live in Tokyo'27"
+   },
+   "artist": {
+    "ja": "TOM MEIGHAN / AZIZ IBRAHIM / SAHAJi / NICK BRINE"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15392/",
+   "id": 301
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-09",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "“RADIO∞INFINITY”プレゼンツ ワンダービートクラブ〜WBC〜第3試合"
+   },
+   "artist": {
+    "ja": "出演：Esteban / cupid tem / めっちゃ美⼈ MC：FM802 DJ ハタノユウスケ"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": "FREE / 未定",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 302
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-09",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "YUTARO FURUTACHIFIRST SOLO LIVE ノンシュガーEBISU LIQUIDROOM 2027.02.09"
+   },
+   "artist": {
+    "ja": "古舘佑太郎"
+   },
+   "genre": "various",
+   "price": 5500,
+   "priceText": "ADV ¥5,500(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/yutarofurutachi_20270209",
+   "id": 303
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-09",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "ストーリーテラーズ"
+   },
+   "artist": {
+    "ja": "加藤隆生と有田さとこと伊藤忠之(fromロボピッチャー ) / 涌井慎 / oa下山晃生(ボタン)"
+   },
+   "genre": "rock",
+   "price": 2500,
+   "priceText": "[open] 18:30 / [start] 19:00 [adv] \\2500 / [door] \\3000",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 304
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-09",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "LiVS TOUR 2026-2027 “ON” TOUR FINAL"
+   },
+   "artist": {
+    "ja": "LiVS"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020175.php",
+   "id": 305
   },
   {
    "soldOut": false,
@@ -5830,7 +5758,97 @@
    "price": 3850,
    "priceText": "￥3,850税込 ￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270209sakai/",
+   "id": 306
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-10",
+   "open": "18:15",
+   "start": null,
+   "title": {
+    "ja": "2027 Road to PACIFICO YOKOHAMA 〜Two Man Live Series〜 「CiON's Love Call」"
+   },
+   "artist": {
+    "ja": "CiON / Teechi"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15782/",
+   "id": 307
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-10",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "CARO 1st TOUR ‘RAISE THE FLAG TOUR’"
+   },
+   "artist": {
+    "ja": "CARO"
+   },
+   "genre": "various",
+   "price": 5500,
+   "priceText": "ADV ￥5,500 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 308
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-10",
+   "open": "18:15",
+   "start": "19:00",
+   "title": {
+    "ja": "つきみるく Band Set Birthday One-Man Live 『SILVER LINING』"
+   },
+   "artist": {
+    "ja": "つきみるく"
+   },
+   "genre": "various",
+   "price": 3800,
+   "priceText": "￥3,800 / ￥4,300",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 309
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-10",
+   "open": "18:15",
+   "start": "19:00",
+   "title": {
+    "ja": "《Last Rainbow Tour》"
+   },
+   "artist": {
+    "ja": "Czecho No Republic"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020342.php",
    "id": 310
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-10",
+   "open": "18:30",
+   "start": "19:30",
+   "title": {
+    "ja": "「とりもどせ、俺のハードコア」"
+   },
+   "artist": {
+    "ja": "鈴木実貴子ズ"
+   },
+   "genre": "various",
+   "price": 4500,
+   "priceText": "ADV ¥4,500(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/suzukimikikozu_20270210",
+   "id": 311
   },
   {
    "soldOut": false,
@@ -5848,7 +5866,115 @@
    "price": 3850,
    "priceText": "￥3,850税込 ￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270210limited/",
-   "id": 311
+   "id": 312
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-11",
+   "open": null,
+   "start": null,
+   "title": {
+    "ja": "夜、泳ぐ ～ Lights Outside Here ～"
+   },
+   "artist": {
+    "ja": "Year After Year / hiragi no / ホームイズヒア / 暮らしにより"
+   },
+   "genre": "rock",
+   "price": 2500,
+   "priceText": "[open] TBA / [start] TBA [adv] \\2500 / [door] \\2500",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 313
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-11",
+   "open": "16:00",
+   "start": null,
+   "title": {
+    "ja": "2027 AxMxP CONCERT ‘X VERSE’ IN JAPAN"
+   },
+   "artist": {
+    "ja": "AxMxP"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15683/",
+   "id": 314
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-11",
+   "open": "15:30",
+   "start": "16:30",
+   "title": {
+    "ja": "XOXO EXTREME 10周年記念大祭 〜EXTREME頭脳改革〜"
+   },
+   "artist": {
+    "ja": "XOXO EXTREME with 超絶技巧バンド / ＜GUEST＞ COALTAR OF THE DEEPERS / アーバンギャルド"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020294.php",
+   "id": 315
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-11",
+   "open": "16:30",
+   "start": "17:00",
+   "title": {
+    "ja": "one-man tour 「とは？」"
+   },
+   "artist": {
+    "ja": "リュックと添い寝ごはん"
+   },
+   "genre": "various",
+   "price": 5500,
+   "priceText": "￥5,500 / 未定",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 316
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-11",
+   "open": "16:30",
+   "start": "17:30",
+   "title": {
+    "ja": "時速36km presents “Super Ordinary vol.5”"
+   },
+   "artist": {
+    "ja": "時速36km GUEST： PK shampoo"
+   },
+   "genre": "various",
+   "price": 5800,
+   "priceText": "ADV ￥5,800 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 317
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-11",
+   "open": "17:00",
+   "start": "17:45",
+   "title": {
+    "ja": "3rd Anniversary ONE MAN LIVE -BAND SET-「LIFEJACK」"
+   },
+   "artist": {
+    "ja": "YOLOZ"
+   },
+   "genre": "various",
+   "price": 3000,
+   "priceText": "ADV ¥3,000(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/yoloz_20270211",
+   "id": 318
   },
   {
    "soldOut": false,
@@ -5866,7 +5992,61 @@
    "price": 4950,
    "priceText": "￥4,950税込 ￥4,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270211murata/",
-   "id": 312
+   "id": 319
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-12",
+   "open": "16:00",
+   "start": "16:40",
+   "title": {
+    "ja": "ITSUYORU, pre.『Night TUNES SP OSAKA』"
+   },
+   "artist": {
+    "ja": "いつかの夜に僕たちが、 / fishbowl / Kolokol / feelNEO / カラフルスクリーム / 感情線は時をこえて / AsIs / MyDearDarlin’ / すべての瞬間は君だった。 / さくまる。(O.A)"
+   },
+   "genre": "various",
+   "price": 3900,
+   "priceText": "ADV ￥3,900 / DOOR ￥4,500",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 320
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-12",
+   "open": "18:00",
+   "start": "18:30",
+   "title": {
+    "ja": "müde pre.\"スタンス・ドット\" ※当サイトにおける取り置き予約不可"
+   },
+   "artist": {
+    "ja": "müde / オートコード / 青春群像録 / 設計図"
+   },
+   "genre": "rock",
+   "price": 2900,
+   "priceText": "[open] 18:00 / [start] 18:30 [adv] \\2900 / 学割 ¥2400 / [door] \\未定",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 321
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-12",
+   "open": "18:15",
+   "start": "19:00",
+   "title": {
+    "ja": "iCO ONE-MAN TOUR 2027 『果てのないそれに名前をつけたら』"
+   },
+   "artist": {
+    "ja": "iCO"
+   },
+   "genre": "various",
+   "price": 4500,
+   "priceText": "￥4,500 / 未定",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 322
   },
   {
    "soldOut": false,
@@ -5884,7 +6064,151 @@
    "price": 4000,
    "priceText": "￥4,000（1ドリンク付）",
    "url": "https://pit-inn.com/artist_live_info/270212baba/",
-   "id": 313
+   "id": 323
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-13",
+   "open": "18:00",
+   "start": null,
+   "title": {
+    "ja": "Port Primal Tour"
+   },
+   "artist": {
+    "ja": "Newspeak"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15250/",
+   "id": 324
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-13",
+   "open": "16:30",
+   "start": "17:00",
+   "title": {
+    "ja": "はしpresents『WILDNESS！vol.5"
+   },
+   "artist": {
+    "ja": "Akane Streakinhg Crowd / BASEBALL PITCHER / Make The Pancake / PLATFORM / either / Pitch Blue（oa）"
+   },
+   "genre": "rock",
+   "price": 3500,
+   "priceText": "[open] 16:30 / [start] 17:00 [adv] \\3500 / [door] \\",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 325
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-13",
+   "open": "16:15",
+   "start": "17:00",
+   "title": {
+    "ja": "Ochunism ONE-MAN LIVE 2027 \"Better than Ever\""
+   },
+   "artist": {
+    "ja": "Ochunism"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020297.php",
+   "id": 326
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-13",
+   "open": "16:30",
+   "start": "17:30",
+   "title": {
+    "ja": "TRiDENT EP ”Yeeet!” RELEASE TOUR Yeeet! TOUR 2027"
+   },
+   "artist": {
+    "ja": "TRiDENT"
+   },
+   "genre": "various",
+   "price": 6000,
+   "priceText": "ADV ¥6,000(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/trident_20270213",
+   "id": 327
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-13",
+   "open": "17:00",
+   "start": "17:30",
+   "title": {
+    "ja": "subceiling"
+   },
+   "artist": {
+    "ja": "乙女絵画 / CHEMTRAIL / 天国旅行"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020229.php",
+   "id": 328
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-13",
+   "open": "17:00",
+   "start": "18:00",
+   "title": {
+    "ja": "田我流 ONE MAN LIVE TOUR 2027"
+   },
+   "artist": {
+    "ja": "田我流"
+   },
+   "genre": "various",
+   "price": 6000,
+   "priceText": "ADV 一般 : ￥6,000 中高生割 : ￥3,000 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 329
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-13",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "TOUCH di ROAD Powered by NISHIHARA SHOKAI"
+   },
+   "artist": {
+    "ja": "CHOZEN LEE and THE BANG ATTACK"
+   },
+   "genre": "various",
+   "price": 6000,
+   "priceText": "￥6,000 / ￥7,000",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 330
+  },
+  {
+   "soldOut": false,
+   "venue": "socore",
+   "date": "2027-02-13",
+   "open": "19:00",
+   "start": "19:00",
+   "title": {
+    "ja": "“CINEMECHANICA” Japan Tour 2027 in Osaka"
+   },
+   "artist": {
+    "ja": "■Special Act CINEMECHANICA (from:U.S) ■Support Act forget me not elephant the yawn quartet"
+   },
+   "genre": "various",
+   "price": 5500,
+   "priceText": "Start: 19:00 / Adv: ¥5,500 (D別) / Door: ¥6,300 (D別)",
+   "url": "https://socorefactory.com/schedule/2027/02/13/cinemechanica-japan-tour-2027-in-osaka/",
+   "id": 331
   },
   {
    "soldOut": false,
@@ -5902,7 +6226,115 @@
    "price": 4000,
    "priceText": "￥4,000（1ドリンク付）",
    "url": "https://pit-inn.com/artist_live_info/270213baba/",
-   "id": 314
+   "id": 332
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-14",
+   "open": "17:00",
+   "start": null,
+   "title": {
+    "ja": "LONGMAN tour 2026-2027 「No Brakes」"
+   },
+   "artist": {
+    "ja": "LONGMAN"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15151/",
+   "id": 333
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-14",
+   "open": "12:00",
+   "start": "12:30",
+   "title": {
+    "ja": "mogran'BAR"
+   },
+   "artist": {
+    "ja": "atuiso / music start against young assult again / nayuta / シゼンカイノオキテ"
+   },
+   "genre": "rock",
+   "price": 2500,
+   "priceText": "[open] 12:00 / [start] 12:30 [adv] \\2500 / [door] \\3000",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 334
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-14",
+   "open": "16:45",
+   "start": "17:30",
+   "title": {
+    "ja": "甘い暴力 クソプレゼンツ 『バレンタイン心中』"
+   },
+   "artist": {
+    "ja": "甘い暴力"
+   },
+   "genre": "various",
+   "price": 5500,
+   "priceText": "ADV ￥5,500 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 335
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-14",
+   "open": "16:30",
+   "start": "17:30",
+   "title": {
+    "ja": "SHAKALABBITS LIVE TOUR 2027 GRAVITY="
+   },
+   "artist": {
+    "ja": "SHAKALABBITS"
+   },
+   "genre": "various",
+   "price": 5000,
+   "priceText": "ADV ¥5,000(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/shakalabbits_20270214",
+   "id": 336
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-14",
+   "open": "17:30",
+   "start": "18:00",
+   "title": {
+    "ja": "「初恋の嵐 西山達郎生誕祭～初恋の嵐 カモンアゲイン!2027～」大阪編"
+   },
+   "artist": {
+    "ja": "初恋の嵐 (ゲストミュージシャン：guitar : 木暮晋也（Hicksville）/玉川裕高 key : 高野勲) ゲストボーカル：後日解禁"
+   },
+   "genre": "various",
+   "price": 6500,
+   "priceText": "￥6,500 / ￥7,000",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 337
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-14",
+   "open": "17:00",
+   "start": "18:00",
+   "title": {
+    "ja": "Release tour 2MAN LIVE"
+   },
+   "artist": {
+    "ja": "揺れるは幽霊 / Homecomings"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020310.php",
+   "id": 338
   },
   {
    "soldOut": false,
@@ -5920,7 +6352,79 @@
    "price": 4400,
    "priceText": "￥4,400税込 ￥4,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270214nbaba/",
-   "id": 315
+   "id": 339
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-15",
+   "open": "17:30",
+   "start": "18:00",
+   "title": {
+    "ja": "超 IDOL PARTY2027"
+   },
+   "artist": {
+    "ja": "みゆ / しおり / もか / らん / ひめか / ある。 / みあ / くらげ / はるさめ / のえる / りり / あむ / うさっち / めそ / るな / うすい / めゆ / ゆに / しろ"
+   },
+   "genre": "various",
+   "price": 1000,
+   "priceText": "￥1,000 / 未定",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 340
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-15",
+   "open": "18:00",
+   "start": "18:30",
+   "title": {
+    "ja": "MAJI ASOBI Vol.1"
+   },
+   "artist": {
+    "ja": "kohamo / VINII / GeTO / かわにしなつき"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020328.php",
+   "id": 341
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-15",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "「THE KEBABS 寄集」"
+   },
+   "artist": {
+    "ja": "THE KEBABS"
+   },
+   "genre": "various",
+   "price": 5500,
+   "priceText": "ADV ￥5,500 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 342
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-15",
+   "open": "19:00",
+   "start": "19:00",
+   "title": {
+    "ja": "Redhair Rosy presents『YOU’RE HEADING TO MCFDN. WE’LL TAKE YOU TO MCFDN.』 ※当サイトにおける取り置き予約不可"
+   },
+   "artist": {
+    "ja": "LIVE：Redhair Rosy DJ：Yu Ando / SALPA / matsushi"
+   },
+   "genre": "rock",
+   "price": 4000,
+   "priceText": "[open] 19:00 / [start] 19:00DJstart [adv] \\4000 / [door] \\",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 343
   },
   {
    "soldOut": false,
@@ -5938,7 +6442,7 @@
    "price": 4400,
    "priceText": "￥4,400税込 ￥4,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270215shimizu/",
-   "id": 316
+   "id": 344
   },
   {
    "soldOut": false,
@@ -5956,7 +6460,43 @@
    "price": 3300,
    "priceText": "￥3,300税込 ￥3,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270216suzuki/",
-   "id": 317
+   "id": 345
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-17",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "Gum-9 1st oneman tour 「See's the Star Tour 2027」"
+   },
+   "artist": {
+    "ja": "Gum-9"
+   },
+   "genre": "various",
+   "price": 5000,
+   "priceText": "￥5,000 / ￥5,500",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 346
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-17",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": ""
+   },
+   "artist": {
+    "ja": "APPLE VINEGAR -Music Award- 2027 Special Opening Party"
+   },
+   "genre": "various",
+   "price": 6500,
+   "priceText": "ADV スタンディング ¥6,500(税込・ドリンク代別)",
+   "url": "https://www.liquidroom.net/schedule/applevinegarmusicaward2027_20270217",
+   "id": 347
   },
   {
    "soldOut": false,
@@ -5974,7 +6514,97 @@
    "price": 5500,
    "priceText": "￥5,500税込 ￥5,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270217genseiken/",
-   "id": 318
+   "id": 348
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-17",
+   "open": "18:30",
+   "start": "19:30",
+   "title": {
+    "ja": "WWW presents 野口文 × 梅井美咲"
+   },
+   "artist": {
+    "ja": "野口文 / 梅井美咲"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020247.php",
+   "id": 349
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-18",
+   "open": null,
+   "start": null,
+   "title": {
+    "ja": "シャルロット 4th Anniversary LIVE"
+   },
+   "artist": {
+    "ja": "シャルロット"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15802/",
+   "id": 350
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-18",
+   "open": "17:00",
+   "start": "17:30",
+   "title": {
+    "ja": "電脳ヒメカ 毒牙メノ生誕ONEMAN LIVE「冥王ノ証」"
+   },
+   "artist": {
+    "ja": "電脳ヒメカ"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020232.php",
+   "id": 351
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-18",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "おとぼけファイヤー"
+   },
+   "artist": {
+    "ja": "おとぼけビ〜バ〜 / トリプルファイヤー"
+   },
+   "genre": "various",
+   "price": 4500,
+   "priceText": "￥4,500 / ￥5,000",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 352
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-18",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "tsumiki 1st LIVE「DEMPA BOY」"
+   },
+   "artist": {
+    "ja": "ツミキ"
+   },
+   "genre": "various",
+   "price": 5800,
+   "priceText": "ADV スタンディング ¥5,800(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/tsumiki_20270218",
+   "id": 353
   },
   {
    "soldOut": false,
@@ -5992,7 +6622,79 @@
    "price": 4400,
    "priceText": "￥4,400税込 ￥4,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270218hiroki/",
-   "id": 319
+   "id": 354
+  },
+  {
+   "soldOut": false,
+   "venue": "socore",
+   "date": "2027-02-18",
+   "open": "19:30",
+   "start": "19:30",
+   "title": {
+    "ja": "La Dispute Japan Tour 2027 in Osaka"
+   },
+   "artist": {
+    "ja": "La Dispute (US) ANORAK!"
+   },
+   "genre": "various",
+   "price": 7500,
+   "priceText": "Start: 19:30 / Adv: ¥7,500 (D別) / Door: ¥8,500 (D別)",
+   "url": "https://socorefactory.com/schedule/2027/02/18/la-dispute-japan-tour-2027-in-osaka/",
+   "id": 355
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-18",
+   "open": "16:00",
+   "start": "22:00",
+   "title": {
+    "ja": "LEH KARMA SHOWCASE"
+   },
+   "artist": {
+    "ja": "アオイヤマダ / Akim / orie ishii / KELO / CCC / Tojo / Rikubouz / Shoma fr. dambosound / suu / Yakumoor×MANAW / 山川冬樹 / PA：内田直之 / and more"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020336.php",
+   "id": 356
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-19",
+   "open": "18:00",
+   "start": "18:00",
+   "title": {
+    "ja": "Oll Korrect presents “OKAY DAY”"
+   },
+   "artist": {
+    "ja": "Oll Korrect"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020243.php",
+   "id": 357
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-19",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "RAISE THE FLAG Tour"
+   },
+   "artist": {
+    "ja": "CARO"
+   },
+   "genre": "various",
+   "price": 5500,
+   "priceText": "ADV スタンディング ¥5,500(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/caro_20270219",
+   "id": 358
   },
   {
    "soldOut": false,
@@ -6010,7 +6712,115 @@
    "price": null,
    "priceText": null,
    "url": "https://pit-inn.com/artist_live_info/270219onuma/",
-   "id": 320
+   "id": 359
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-20",
+   "open": "18:00",
+   "start": null,
+   "title": {
+    "ja": "Graupel 『EXHALE』RELEASE TOUR 2027"
+   },
+   "artist": {
+    "ja": "Graupel / View From The Soyuz / HIKAGE"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15155/",
+   "id": 360
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-20",
+   "open": "15:00",
+   "start": "15:30",
+   "title": {
+    "ja": "Live Event 「Face to Face」"
+   },
+   "artist": {
+    "ja": "四季日和 / BLUE / Zero to Sixty in Five / ISHII SK Band / OK-ばんど"
+   },
+   "genre": "various",
+   "price": 2500,
+   "priceText": "￥2,500 / 未定",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 361
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-20",
+   "open": "17:00",
+   "start": "18:00",
+   "title": {
+    "ja": "笹川真生 単独公演「ひかりのそこ 第７層」"
+   },
+   "artist": {
+    "ja": "笹川真生 【Support Member】 G: 秋好佑紀 / B: 田中雄大 / Dr: 嶋英治 / Key: 澤田千冬"
+   },
+   "genre": "various",
+   "price": 6600,
+   "priceText": "ADV 通常：￥6,600 VIP：￥5,500 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 362
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-20",
+   "open": "17:15",
+   "start": "18:00",
+   "title": {
+    "ja": "DURDN presents \"HIGH SYNC #04\""
+   },
+   "artist": {
+    "ja": "DURDN / 新東京"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020278.php",
+   "id": 363
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-20",
+   "open": "18:00",
+   "start": "18:30",
+   "title": {
+    "ja": "ナノ23周年月間⓵ Still Crying presents『まだ、泣いている。"
+   },
+   "artist": {
+    "ja": "Still Crying / Pitch Blue / 追い風、朝 / SAIHATE"
+   },
+   "genre": "rock",
+   "price": 2500,
+   "priceText": "[open] 18:00 / [start] 18:30 [adv] \\2500 学割¥1500 / [door] \\",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 364
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-20",
+   "open": "17:30",
+   "start": "18:30",
+   "title": {
+    "ja": "WWW presents Kianna ONE-MAN LIVE \"Instinct\""
+   },
+   "artist": {
+    "ja": "Kianna"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020206.php",
+   "id": 365
   },
   {
    "soldOut": false,
@@ -6028,7 +6838,7 @@
    "price": 2000,
    "priceText": "OPEN：19:00 2000円+1drink",
    "url": "https://www.metro.ne.jp/schedule/270220/",
-   "id": 321
+   "id": 366
   },
   {
    "soldOut": false,
@@ -6046,7 +6856,97 @@
    "price": 5500,
    "priceText": "前売り:￥5,500税込 ￥5,000＋税（1DRINK付) 当日: ￥6,050税込 ￥5,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270220yorumelraw/",
-   "id": 322
+   "id": 367
+  },
+  {
+   "soldOut": false,
+   "venue": "socore",
+   "date": "2027-02-20",
+   "open": "20:00",
+   "start": "20:00",
+   "title": {
+    "ja": "SECOND TO NONE solo Koncert 2027"
+   },
+   "artist": {
+    "ja": "■LIVE SECOND TO NONE ■DJ Junya Hirano (environment 0g / remodel) ■FOOD 暗黒 ■flyer designed by @nassan_072"
+   },
+   "genre": "various",
+   "price": 2200,
+   "priceText": "Start: 20:00 / Adv: ¥2,200 (D込) / Door: ¥2,200 (D込)",
+   "url": "https://socorefactory.com/schedule/2027/02/20/second-to-none-solo-koncert-2027/",
+   "id": 368
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-21",
+   "open": "13:00",
+   "start": "13:30",
+   "title": {
+    "ja": "ナノ23周年月間② オワリカラ 19年目のリクエストワンマンライブ 『JUQU-JUQU』【京都編】 ※当サイトのおける取り置き予約不可"
+   },
+   "artist": {
+    "ja": "オワリカラ"
+   },
+   "genre": "rock",
+   "price": null,
+   "priceText": "[open] 13:00 / [start] 13:30 [adv] \\ / [door] \\",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 369
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-21",
+   "open": "12:30",
+   "start": "13:30",
+   "title": {
+    "ja": "NEWFOLK - 8th Anniversary -"
+   },
+   "artist": {
+    "ja": "山二つ / 台風クラブ / ゴリラ祭ーズ / 超右腕 / 座布団忍者 / 三輪二郎バンド / 工藤将也 / フー・ドゥ・ユー・ラブ"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020347.php",
+   "id": 370
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-21",
+   "open": "16:00",
+   "start": "16:30",
+   "title": {
+    "ja": "SEAMO LIVE TOUR 2027 〜to be proud〜"
+   },
+   "artist": {
+    "ja": "SEAMO"
+   },
+   "genre": "various",
+   "price": 7500,
+   "priceText": "￥7,500 / 未定",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 371
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-21",
+   "open": "16:00",
+   "start": "17:00",
+   "title": {
+    "ja": "the meaning of life TOUR 2027"
+   },
+   "artist": {
+    "ja": "yama"
+   },
+   "genre": "various",
+   "price": 6500,
+   "priceText": "ADV ￥6,500 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 372
   },
   {
    "soldOut": false,
@@ -6064,7 +6964,7 @@
    "price": 7800,
    "priceText": "OPEN：17:00 ｜START 18:00 Adv.￥7,800+1drink",
    "url": "https://www.metro.ne.jp/schedule/270221/",
-   "id": 323
+   "id": 373
   },
   {
    "soldOut": false,
@@ -6082,7 +6982,79 @@
    "price": 4400,
    "priceText": "￥4,400税込 ￥4,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270221birthday/",
-   "id": 324
+   "id": 374
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-22",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "みーぽん。ONE MAN LIVE 「なにわ湯けむり劇場 〜大阪革命〜」"
+   },
+   "artist": {
+    "ja": "みーぽん。"
+   },
+   "genre": "various",
+   "price": 20000,
+   "priceText": "ADV スーパープレミア：￥20,000 プレミア：￥10,000 スタンディング：￥6,500 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 375
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-22",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "橘田ほのかバースデーワンマン 「日々のあわい」"
+   },
+   "artist": {
+    "ja": "橘田ほのか"
+   },
+   "genre": "various",
+   "price": 4500,
+   "priceText": "￥4,500 / ￥5,000",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 376
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-22",
+   "open": "18:15",
+   "start": "19:00",
+   "title": {
+    "ja": "XinU 5th Anniversary 1st Album “XinU” LP Record Release Live XinU Xings \"XinU\""
+   },
+   "artist": {
+    "ja": "XinU"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020165.php",
+   "id": 377
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-22",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "PETER CAT RECORDING CO."
+   },
+   "artist": {
+    "ja": "PETER CAT RECORDING CO."
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020122.php",
+   "id": 378
   },
   {
    "soldOut": false,
@@ -6100,7 +7072,97 @@
    "price": 4950,
    "priceText": "￥4,950税込 ￥4,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270222nakayama/",
-   "id": 325
+   "id": 379
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-23",
+   "open": "15:45",
+   "start": "16:30",
+   "title": {
+    "ja": "堂島孝平生誕フェス -2027-〈LIVE公演〉"
+   },
+   "artist": {
+    "ja": "堂島孝平"
+   },
+   "genre": "various",
+   "price": 8500,
+   "priceText": "ADV 黄昏流星群限定 前方指定席 ¥8,500(税込・ドリンクチャージ別) 黄昏流星群 スタンディング ¥7,500(税込・ドリンクチャージ別) スタンディング ¥7,500(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/dojimakohei_20270223-1",
+   "id": 380
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-23",
+   "open": "16:15",
+   "start": "17:00",
+   "title": {
+    "ja": "ちゃー誕2027"
+   },
+   "artist": {
+    "ja": "yosugala"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020320.php",
+   "id": 381
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-23",
+   "open": "17:00",
+   "start": "17:30",
+   "title": {
+    "ja": "ナノ23周年月間③ work from tomorrow presents『先輩！バンド楽しいっす！vol.4"
+   },
+   "artist": {
+    "ja": "wrok from tomorrow / 青の時代"
+   },
+   "genre": "rock",
+   "price": 2500,
+   "priceText": "[open] 17:00 / [start] 17:30 [adv] \\2500 / [door] \\3000",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 382
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-23",
+   "open": "17:00",
+   "start": "18:00",
+   "title": {
+    "ja": "JAPAN TOUR from 171"
+   },
+   "artist": {
+    "ja": "171"
+   },
+   "genre": "various",
+   "price": 4500,
+   "priceText": "ADV 立見通常：￥4,500 立見学割：￥3,500 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 383
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-23",
+   "open": "17:15",
+   "start": "18:00",
+   "title": {
+    "ja": "30th ワンマンライブ「Dubbing17」"
+   },
+   "artist": {
+    "ja": "あらかじめ決められた恋人たちへ"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020261.php",
+   "id": 384
   },
   {
    "soldOut": false,
@@ -6118,7 +7180,61 @@
    "price": 3850,
    "priceText": "￥3,850税込 ￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270223moriya/",
-   "id": 326
+   "id": 385
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-23",
+   "open": "19:30",
+   "start": "20:00",
+   "title": {
+    "ja": "堂島孝平生誕フェス -2027-〈打上げ公演〉"
+   },
+   "artist": {
+    "ja": "堂島孝平"
+   },
+   "genre": "various",
+   "price": 5000,
+   "priceText": "ADV 黄昏流星群 自由席 ¥5,000(税込・ドリンクチャージ込) 自由席 ¥5,000(税込・ドリンクチャージ込)",
+   "url": "https://www.liquidroom.net/schedule/dojimakohei_20270223-2",
+   "id": 386
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-24",
+   "open": "18:00",
+   "start": null,
+   "title": {
+    "ja": "SOLARIS TOUR 2027 - WHERE THE LIGHT BECOMES THE FIRE-"
+   },
+   "artist": {
+    "ja": "Crystal Lake"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15574/",
+   "id": 387
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-24",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "WHITE ASH One Man Tour 2027 “Tiny Robots”"
+   },
+   "artist": {
+    "ja": "WHITE ASH"
+   },
+   "genre": "various",
+   "price": 4400,
+   "priceText": "ADV ¥4,400(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/whiteash_20270224",
+   "id": 388
   },
   {
    "soldOut": false,
@@ -6136,7 +7252,79 @@
    "price": 4400,
    "priceText": "￥4,400税込 ￥4,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270224karashima/",
-   "id": 327
+   "id": 389
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-25",
+   "open": "18:00",
+   "start": null,
+   "title": {
+    "ja": "GURRIERS"
+   },
+   "artist": {
+    "ja": "GURRIERS"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15459/",
+   "id": 390
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-25",
+   "open": "17:30",
+   "start": "18:30",
+   "title": {
+    "ja": "ユーバランス2027"
+   },
+   "artist": {
+    "ja": "青葉市子 / 網守将平 / xxx / 詩的な食卓 / パソコン音楽クラブ / 福原音 / LAUSBUB"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020262.php",
+   "id": 391
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-25",
+   "open": "18:15",
+   "start": "18:45",
+   "title": {
+    "ja": "ナノ23周年月間④ 『溶かす』 feat.oharai lll「utsuroi」release party"
+   },
+   "artist": {
+    "ja": "oharai lll / 余類 / ホームイズヒア / vidro"
+   },
+   "genre": "rock",
+   "price": 2500,
+   "priceText": "[open] 18:15 / [start] 18:45 [adv] \\2500 / [door] \\3000",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 392
+  },
+  {
+   "soldOut": false,
+   "venue": "liquidroom",
+   "date": "2027-02-25",
+   "open": "18:15",
+   "start": "19:15",
+   "title": {
+    "ja": "プピリットパロ Road to LIQUIDROOM 「精神と時の部屋ツアー 2026-2027」"
+   },
+   "artist": {
+    "ja": "プピリットパロ"
+   },
+   "genre": "various",
+   "price": 4000,
+   "priceText": "ADV 一般 ¥4,000(税込・ドリンクチャージ別) 22歳以下 ¥3,000(税込・ドリンクチャージ別)",
+   "url": "https://www.liquidroom.net/schedule/pupirittoparo_20270225",
+   "id": 393
   },
   {
    "soldOut": false,
@@ -6154,7 +7342,115 @@
    "price": 3850,
    "priceText": "前売り:￥3,850税込 ￥3,500＋税（1DRINK付) 当日: ￥4,400税込 ￥4,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270225vocalwoodwind/",
-   "id": 328
+   "id": 394
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-25",
+   "open": "19:00",
+   "start": "20:00",
+   "title": {
+    "ja": "WWW presents SleepInside ONE-MAN SHOW \"Being in a Band\""
+   },
+   "artist": {
+    "ja": "SleepInside"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020276.php",
+   "id": 395
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-26",
+   "open": "18:00",
+   "start": null,
+   "title": {
+    "ja": "Michael Kaneko Reprise Release Tour 2026-2027"
+   },
+   "artist": {
+    "ja": "Michael Kaneko"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/15446/",
+   "id": 396
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-26",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": "Lonely In Paradise Japan Tour"
+   },
+   "artist": {
+    "ja": "NOTD GUEST：TBC"
+   },
+   "genre": "various",
+   "price": 8500,
+   "priceText": "ADV ￥8,500 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 397
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-26",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "ナノ23周年月間⑤ CELCY presents 『NERDPROTECT -Leaving Home- 』 ※当サイトのおける取り置き予約不可"
+   },
+   "artist": {
+    "ja": "CELCY / hananashi / kurage"
+   },
+   "genre": "rock",
+   "price": 3000,
+   "priceText": "[open] 18:30 / [start] 19:00 [adv] \\3000 / [door] \\4000",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 398
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-26",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "ORCALAND ONE MAN TOUR 2027 \"ODORI場WINTER\""
+   },
+   "artist": {
+    "ja": "ORCALAND"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020111.php",
+   "id": 399
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-26",
+   "open": "18:00",
+   "start": "19:00",
+   "title": {
+    "ja": ""
+   },
+   "artist": {
+    "ja": "Bleech 9:3"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020208.php",
+   "id": 400
   },
   {
    "soldOut": false,
@@ -6172,7 +7468,115 @@
    "price": 3850,
    "priceText": "￥3,850税込 ￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270226ruike/",
-   "id": 329
+   "id": 401
+  },
+  {
+   "soldOut": false,
+   "venue": "unit",
+   "date": "2027-02-27",
+   "open": "16:00",
+   "start": null,
+   "title": {
+    "ja": "OKIBARI"
+   },
+   "artist": {
+    "ja": "夜の本気ダンス"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www.unit-tokyo.com/schedule/14656/",
+   "id": 402
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-27",
+   "open": "16:15",
+   "start": "17:00",
+   "title": {
+    "ja": "SPARK _SELF vol.2 -How do you want to spark?-"
+   },
+   "artist": {
+    "ja": "sanetii / トンボコープ / 浪漫派マシュマロ"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020330.php",
+   "id": 403
+  },
+  {
+   "soldOut": true,
+   "venue": "bigcat",
+   "date": "2027-02-27",
+   "open": "17:00",
+   "start": "18:00",
+   "title": {
+    "ja": "Fly Me To The Moon TOUR 2027 – Debut 10th Anniversary –"
+   },
+   "artist": {
+    "ja": "BURNOUT SYNDROMES"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": "ADV SOLD OUT",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 404
+  },
+  {
+   "soldOut": false,
+   "venue": "janus",
+   "date": "2027-02-27",
+   "open": "17:30",
+   "start": "18:00",
+   "title": {
+    "ja": "Chimothy→ ワンマンツアー2027 「GIVE LOVE」"
+   },
+   "artist": {
+    "ja": "Chimothy→"
+   },
+   "genre": "various",
+   "price": 3300,
+   "priceText": "￥3,300 / ￥3,800",
+   "url": "https://janusosaka.com/schedule/2027-02",
+   "id": 405
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-27",
+   "open": "18:30",
+   "start": "19:00",
+   "title": {
+    "ja": "ナノ23周年月間⑥ SYAYOS『ミュージック大放出ツアーin京都』 ※当サイトのおける取り置き予約不可"
+   },
+   "artist": {
+    "ja": "SYAYOS / Hammer Head Shark"
+   },
+   "genre": "rock",
+   "price": 4000,
+   "priceText": "[open] 18:30 / [start] 19:00 [adv] \\4000 / [door] \\",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 406
+  },
+  {
+   "soldOut": false,
+   "venue": "socore",
+   "date": "2027-02-27",
+   "open": "19:00",
+   "start": "19:00",
+   "title": {
+    "ja": "N4TURAL KILLERS ONE MAN LIVE 【愛ってやつなのかーい⁉︎】"
+   },
+   "artist": {
+    "ja": "■ONE MAN GIG N4TURAL KILLERS ｜ナチュラルキラーズ"
+   },
+   "genre": "various",
+   "price": 4000,
+   "priceText": "Start: 19:00 / Adv: ¥4,000 (D別) / Door: ¥4,500 (D別)",
+   "url": "https://socorefactory.com/schedule/2027/02/27/n4tural-killers-one-man-live-%e3%80%90%e6%84%9b%e3%81%a3%e3%81%a6%e3%82%84%e3%81%a4%e3%81%aa%e3%81%ae%e3%81%8b%e3%83%bc%e3%81%84%e2%81%89%ef%b8%8e%e3%80%91/",
+   "id": 407
   },
   {
    "soldOut": false,
@@ -6190,7 +7594,97 @@
    "price": 3850,
    "priceText": "￥3,850税込 ￥3,500＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270227ruike/",
-   "id": 330
+   "id": 408
+  },
+  {
+   "soldOut": false,
+   "venue": "bigcat",
+   "date": "2027-02-28",
+   "open": "16:00",
+   "start": "17:00",
+   "title": {
+    "ja": "chilldspot 6th one man tour 2027"
+   },
+   "artist": {
+    "ja": "chilldspot"
+   },
+   "genre": "various",
+   "price": 5500,
+   "priceText": "ADV ￥5,500 / DOOR 未定",
+   "url": "https://bigcat-live.com/2027/02",
+   "id": 409
+  },
+  {
+   "soldOut": false,
+   "venue": "www",
+   "date": "2027-02-28",
+   "open": "17:00",
+   "start": "18:00",
+   "title": {
+    "ja": "Mercy Woodpecker ONE-MAN LIVE at Shibuya WWW 「Catch the Lights」"
+   },
+   "artist": {
+    "ja": "Mercy Woodpecker"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020076.php",
+   "id": 410
+  },
+  {
+   "soldOut": false,
+   "venue": "wwwx",
+   "date": "2027-02-28",
+   "open": "17:15",
+   "start": "18:00",
+   "title": {
+    "ja": "アイリフドーパ presents “EUROPA” powered by ONE MAN DUNGEON"
+   },
+   "artist": {
+    "ja": "アイリフドーパ"
+   },
+   "genre": "various",
+   "price": null,
+   "priceText": null,
+   "url": "https://www-shibuya.jp/schedule/020123.php",
+   "id": 411
+  },
+  {
+   "soldOut": false,
+   "venue": "nano",
+   "date": "2027-02-28",
+   "open": "18:00",
+   "start": "18:30",
+   "title": {
+    "ja": "猫は液体 1st Album「Nekowaekitai」Release Live Tour Final 京都編 ※当サイトにおける取り置き予約不可"
+   },
+   "artist": {
+    "ja": "猫は液体"
+   },
+   "genre": "rock",
+   "price": 3000,
+   "priceText": "[open] 18:00 / [start] 18:30 [adv] \\3000 / [door] \\",
+   "url": "http://livehouse-nano.com/schedule_next.php",
+   "id": 412
+  },
+  {
+   "soldOut": false,
+   "venue": "socore",
+   "date": "2027-02-28",
+   "open": "18:30",
+   "start": "18:30",
+   "title": {
+    "ja": "butohes 3rd EP FAR Release Tour【大阪篇】 “tohkuni2″"
+   },
+   "artist": {
+    "ja": "butohes 國 colormal blondy"
+   },
+   "genre": "various",
+   "price": 3000,
+   "priceText": "Start: 18:30 / Adv: ¥3,000 (D別) / Door: ¥3,500 (D別)",
+   "url": "https://socorefactory.com/schedule/2027/02/28/butohes-3rd-ep-far-release-tour%e3%80%90%e5%a4%a7%e9%98%aa%e7%af%87%e3%80%91tohkuni2/",
+   "id": 413
   },
   {
    "soldOut": false,
@@ -6208,7 +7702,7 @@
    "price": 3300,
    "priceText": "￥3,300税込 ￥3,000＋税（1DRINK付)",
    "url": "https://pit-inn.com/artist_live_info/270228yamada/",
-   "id": 331
+   "id": 414
   },
   {
    "soldOut": false,
@@ -6226,7 +7720,7 @@
    "price": 4000,
    "priceText": "OPEN：17:00 START : 17:30 前売 : ¥4,000+1D",
    "url": "https://www.metro.ne.jp/schedule/270314/",
-   "id": 332
+   "id": 415
   },
   {
    "soldOut": false,
@@ -6244,7 +7738,7 @@
    "price": 5000,
    "priceText": "OPEN：17:00 Adv.5,000円＋1D Door. 6,000円＋1D",
    "url": "https://www.metro.ne.jp/schedule/270328/",
-   "id": 333
+   "id": 416
   }
  ]
 }
